@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "updated_at_local": "2026-11-29T15:00:39.561768-07:00",
+  "updated_at_local": "2026-11-29T15:08:13.027090-07:00",
   "latest_metar_time": "2026-11-29T14:51:00-07:00",
-  "latest_temp_f": 75.92,
+  "latest_temp_f": 76.0,
   "latest_precise_temp_f": 75.92,
-  "latest_dewpoint_f": 37.04,
-  "raw_metar_peak_f": 75.92,
+  "latest_dewpoint_f": 37.0,
+  "raw_metar_peak_f": 76.0,
   "precise_metar_peak_f": 75.92,
   "six_hour_max_f": 69,
   "six_hour_max_report_time": "2026-11-29T10:51:00-07:00",
@@ -132,8 +132,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-11-29T21:34:02+00:00",
-    "prior_time_utc": "2026-11-29T21:04:02+00:00",
+    "latest_time_utc": "2026-11-29T21:48:58+00:00",
+    "prior_time_utc": "2026-11-29T21:18:58+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -168,16 +168,16 @@
       "strike_type": "between",
       "floor_strike": 77.0,
       "cap_strike": 78.0,
-      "yes_bid": 0.94,
-      "yes_ask": 0.95,
-      "last_price": 0.94,
-      "market_mid": 0.945,
+      "yes_bid": 0.86,
+      "yes_ask": 0.92,
+      "last_price": 0.86,
+      "market_mid": 0.89,
       "close_time": "2026-11-30T07:00:00Z",
       "occurrence_datetime": "2026-11-30T15:00:00Z",
       "updated_time": "2026-11-28T15:00:01.988448Z",
-      "model_probability": 0.7094682230869,
-      "edge_vs_ask": -0.2405317769130999,
-      "difference": -0.2355317769130999
+      "model_probability": 0.7387622149837134,
+      "edge_vs_ask": -0.18123778501628662,
+      "difference": -0.1512377850162866
     },
     {
       "ticker": "KXHIGHTPHX-26NOV29-T77",
@@ -194,9 +194,9 @@
       "close_time": "2026-11-30T07:00:00Z",
       "occurrence_datetime": "2026-11-30T15:00:00Z",
       "updated_time": "2026-11-28T15:00:01.988448Z",
-      "model_probability": 0.22957198443579768,
-      "edge_vs_ask": 0.21957198443579767,
-      "difference": 0.22457198443579768
+      "model_probability": 0.19999999999999998,
+      "edge_vs_ask": 0.18999999999999997,
+      "difference": 0.19499999999999998
     },
     {
       "ticker": "KXHIGHTPHX-26NOV29-B79.5",
@@ -206,16 +206,16 @@
       "strike_type": "between",
       "floor_strike": 79.0,
       "cap_strike": 80.0,
-      "yes_bid": 0.05,
-      "yes_ask": 0.07,
+      "yes_bid": 0.06,
+      "yes_ask": 0.15,
       "last_price": 0.09,
-      "market_mid": 0.060000000000000005,
+      "market_mid": 0.105,
       "close_time": "2026-11-30T07:00:00Z",
       "occurrence_datetime": "2026-11-30T15:00:00Z",
       "updated_time": "2026-11-28T15:00:01.988448Z",
-      "model_probability": 0.0609597924773022,
-      "edge_vs_ask": -0.009040207522697803,
-      "difference": 0.0009597924773021987
+      "model_probability": 0.06123778501628665,
+      "edge_vs_ask": -0.08876221498371334,
+      "difference": -0.04376221498371335
     },
     {
       "ticker": "KXHIGHTPHX-26NOV29-B81.5",
@@ -277,22 +277,21 @@
   ],
   "model_method": "nws_anchored",
   "model_bundle": "h15.joblib",
-  "observed_floor_f": 75.92,
-  "model_predicted_high_f": 76.99242725792581,
-  "model_correction_f": -2.0075727420741885,
+  "observed_floor_f": 76.0,
+  "model_predicted_high_f": 77.01431057471832,
+  "model_correction_f": -1.9856894252816772,
   "likely_low_f": 76,
   "likely_high_f": 78,
   "confidence": "MEDIUM",
   "model_mae_f": 0.711088213527789,
   "distribution": {
-    "75": 0.004539559014267185,
-    "76": 0.22503242542153049,
-    "77": 0.4066147859922179,
-    "78": 0.3028534370946822,
-    "79": 0.04345006485084306,
-    "80": 0.017509727626459144
+    "76": 0.19999999999999998,
+    "77": 0.4214983713355049,
+    "78": 0.3172638436482085,
+    "79": 0.04364820846905538,
+    "80": 0.01758957654723127
   },
-  "bucket_probability_total": 0.9999999999999999,
+  "bucket_probability_total": 1.0,
   "largest_model_ask_gap": {
     "ticker": "KXHIGHTPHX-26NOV29-T77",
     "event_ticker": "KXHIGHTPHX-26NOV29",
@@ -308,9 +307,9 @@
     "close_time": "2026-11-30T07:00:00Z",
     "occurrence_datetime": "2026-11-30T15:00:00Z",
     "updated_time": "2026-11-28T15:00:01.988448Z",
-    "model_probability": 0.22957198443579768,
-    "edge_vs_ask": 0.21957198443579767,
-    "difference": 0.22457198443579768
+    "model_probability": 0.19999999999999998,
+    "edge_vs_ask": 0.18999999999999997,
+    "difference": 0.19499999999999998
   },
   "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
@@ -331,7 +330,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-11-29T15:00:31.940537-07:00",
+    "collected_at_local": "2026-11-29T15:08:07.029476-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -371,7 +370,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 75.92
+    "observed_floor_f": 76.0
   },
   "wethr_observed_high": {
     "available": false,
@@ -389,7 +388,7 @@
     "range_80_high_f": 91.0,
     "median_heating_remaining_f": 13.0
   },
-  "next_update_local": "2026-11-29T15:05:00-07:00",
+  "next_update_local": "2026-11-29T15:20:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -563,9 +562,9 @@
     {
       "checkpoint_hour": 15.0,
       "latest_precise_temp_f": 75.92,
-      "latest_temp_f": 75.92,
+      "latest_temp_f": 76.0,
       "six_hour_max_f": 69.0,
-      "model_predicted_high_f": 76.99242725792581,
+      "model_predicted_high_f": 77.01431057471832,
       "nws_am_forecast_high_f": 79.0,
       "weather_risk": "MEDIUM"
     }
