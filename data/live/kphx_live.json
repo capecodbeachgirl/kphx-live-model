@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "updated_at_local": "2026-12-05T04:44:55.144529-07:00",
-  "latest_metar_time": "2026-12-05T03:51:00-07:00",
-  "latest_temp_f": 53.0,
-  "latest_precise_temp_f": 53.06,
-  "latest_dewpoint_f": 46.0,
-  "raw_metar_peak_f": 57.92,
-  "precise_metar_peak_f": 57.92,
-  "six_hour_max_f": null,
-  "six_hour_max_report_time": null,
+  "updated_at_local": "2026-12-05T13:18:52.157140-07:00",
+  "latest_metar_time": "2026-12-05T12:51:00-07:00",
+  "latest_temp_f": 62.0,
+  "latest_precise_temp_f": 62.059999999999995,
+  "latest_dewpoint_f": 37.0,
+  "raw_metar_peak_f": 62.0,
+  "precise_metar_peak_f": 62.059999999999995,
+  "six_hour_max_f": 57,
+  "six_hour_max_report_time": "2026-12-05T10:51:00-07:00",
   "nws_am_forecast_high_f": 64.0,
   "nws_am_issued_at": "2026-12-05T04:42:00-07:00",
-  "checkpoint_hour": null,
+  "checkpoint_hour": 13,
   "weather_risk": "LOW",
   "weather_reasons": [
     "No major live weather disruption signal"
@@ -26,80 +26,8 @@
     "available": true,
     "hours": [
       {
-        "time": "2026-12-05T04:00:00-07:00",
-        "temp_f": 50.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Clear",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T05:00:00-07:00",
-        "temp_f": 49.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Clear",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T06:00:00-07:00",
-        "temp_f": 49.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T07:00:00-07:00",
-        "temp_f": 48.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "WSW"
-      },
-      {
-        "time": "2026-12-05T08:00:00-07:00",
-        "temp_f": 49.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "WSW"
-      },
-      {
-        "time": "2026-12-05T09:00:00-07:00",
-        "temp_f": 53.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T10:00:00-07:00",
-        "temp_f": 56.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T11:00:00-07:00",
-        "temp_f": 58.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
-        "time": "2026-12-05T12:00:00-07:00",
-        "temp_f": 59.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "W"
-      },
-      {
         "time": "2026-12-05T13:00:00-07:00",
-        "temp_f": 61.0,
+        "temp_f": 62.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
         "wind_speed": "10 mph",
@@ -115,7 +43,7 @@
       },
       {
         "time": "2026-12-05T15:00:00-07:00",
-        "temp_f": 60.0,
+        "temp_f": 62.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
         "wind_speed": "10 mph",
@@ -123,7 +51,7 @@
       },
       {
         "time": "2026-12-05T16:00:00-07:00",
-        "temp_f": 61.0,
+        "temp_f": 63.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
         "wind_speed": "10 mph",
@@ -131,7 +59,7 @@
       },
       {
         "time": "2026-12-05T17:00:00-07:00",
-        "temp_f": 63.0,
+        "temp_f": 59.0,
         "pop_pct": 0.0,
         "short_forecast": "Sunny",
         "wind_speed": "5 mph",
@@ -139,7 +67,7 @@
       },
       {
         "time": "2026-12-05T18:00:00-07:00",
-        "temp_f": 59.0,
+        "temp_f": 57.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
         "wind_speed": "5 mph",
@@ -147,7 +75,7 @@
       },
       {
         "time": "2026-12-05T19:00:00-07:00",
-        "temp_f": 56.0,
+        "temp_f": 55.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
         "wind_speed": "5 mph",
@@ -155,55 +83,19 @@
       },
       {
         "time": "2026-12-05T20:00:00-07:00",
-        "temp_f": 53.0,
+        "temp_f": 51.0,
         "pop_pct": 0.0,
         "short_forecast": "Clear",
         "wind_speed": "5 mph",
-        "wind_direction": "WSW"
+        "wind_direction": "W"
       }
     ],
     "max_pop_pct": 0.0,
     "thunder_possible": false,
     "rain_possible": false,
     "summary": "No meaningful rain/thunder signal in the remaining NWS hourly forecast",
-    "max_sky_cover_pct": 21.0,
+    "max_sky_cover_pct": 4.0,
     "sky_hours": [
-      {
-        "time": "2026-12-05T04:00:00-07:00",
-        "sky_cover_pct": 21.0
-      },
-      {
-        "time": "2026-12-05T05:00:00-07:00",
-        "sky_cover_pct": 16.0
-      },
-      {
-        "time": "2026-12-05T06:00:00-07:00",
-        "sky_cover_pct": 21.0
-      },
-      {
-        "time": "2026-12-05T07:00:00-07:00",
-        "sky_cover_pct": 17.0
-      },
-      {
-        "time": "2026-12-05T08:00:00-07:00",
-        "sky_cover_pct": 15.0
-      },
-      {
-        "time": "2026-12-05T09:00:00-07:00",
-        "sky_cover_pct": 15.0
-      },
-      {
-        "time": "2026-12-05T10:00:00-07:00",
-        "sky_cover_pct": 11.0
-      },
-      {
-        "time": "2026-12-05T11:00:00-07:00",
-        "sky_cover_pct": 10.0
-      },
-      {
-        "time": "2026-12-05T12:00:00-07:00",
-        "sky_cover_pct": 3.0
-      },
       {
         "time": "2026-12-05T13:00:00-07:00",
         "sky_cover_pct": 1.0
@@ -218,7 +110,7 @@
       },
       {
         "time": "2026-12-05T16:00:00-07:00",
-        "sky_cover_pct": 3.0
+        "sky_cover_pct": 2.0
       },
       {
         "time": "2026-12-05T17:00:00-07:00",
@@ -226,11 +118,11 @@
       },
       {
         "time": "2026-12-05T18:00:00-07:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2026-12-05T19:00:00-07:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2026-12-05T20:00:00-07:00",
@@ -244,9 +136,9 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-05T10:56:00+00:00",
-    "product_id": "aa0e7407-1f6e-418b-824d-cec16d065256",
-    "text": "\n000\nFXUS65 KPSR 051056\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n356 AM MST Sat Dec 5 2026\n\n.KEY MESSAGES...\n\n- Temperatures will cool further this weekend, reaching several \n  degrees below daily normals.\n\n- Some areas will flirt with freezing temperatures for the first\n  time of the season, especially by early Sunday morning, and so \n  a Freeze Watch will be in effect for those areas.\n\n- A passing dry weather system during the first half of next week\n  may result in locally windy conditions down the Lower Colorado \n  River Valley and portions of Southeast California.\n\n- Temperatures will warm to near normal by the beginning of next\n  week and go slightly above normal by the end of next week.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SUNDAY/... \nEarly this morning upper level water vapor satellite imagery \nshows a deep low pressure system centered over NE Utah with a \nshortwave moving through SE CA. This low pushed a cold front with \nshowers and some isolated thunderstorms through the region last \nnight. The cold front and associated showers are still lingering \nacross eastern portions of the CWA. Radar shows a broken line of \nlight showers across Pinal and southern Gila County. This \nactivity will continue to slowly progress eastward through the \nmorning will all activity exiting the CWA by the mid-morning. No \nthunderstorms are expected as MUCAPE values are less than 100 \nJ/kg. Additional rainfall accumulations will be light and \ngenerally under 0.20\". This system is ushering in a bunch of dry \nair. The SPC mesoanalysis shows PWATs around 0.5\" along the cold \nfront, but PWATs of 0.2-0.3\" are just to the north and west. With \nPWATs dropping into the 0.2-0.3\" range, dry conditions will return\nand continue into next week. \n\nIn addition the the much drier air, this system will be ushering in \na lot colder air. As a result, temperatures this weekend will fall \nbelow normal. Afternoon high temperatures are forecasted to be \naround 3-5 degrees below normal, with temperatures ranging from the \nmid 60s to near 70 degrees across SE CA and SW AZ, in the low to mid \n60s across the south-central AZ lower deserts, and in the 50s across \nthe higher terrain areas. Morning low temperatures will also be \non the chilly side, especially Sunday morning where some locations\nmay see their first freeze of the year. A Freeze Watch remains in\nplace for the northwest corner of Maricopa County (Wickenburg \narea), the Globe/Miami and San Carlos areas, and the Mazatzal \nMountains. The NBM shows the Wickenburg area, San Carlos area, and\nMazatzal Mountains having a 60-80% chance of seeing temperatures \nbelow freezing for Sunday morning. It only shows the Globe/Mimi \narea of having a 20-40% chance of going below freezing and this \nare may need to be dropped when the product is upgraded to a \nFreeze Warning. \n\n&&\n\n.LONG TERM /MONDAY THROUGH NEXT FRIDAY/... \nEnsemble members remain in good agreement that another Pacific \ntrough will move through the region during the first half of next \nweek, however there are still differences in the exact positioning \nof the trough. The ensemble models do remain in excellent agreement \nthat this trough will be a dry system and with no moisture in place \ndry conditions will continue for our region. While this system won't \nbring rain chances to our region it will bring breezy to locally \nwindy conditions to southeast California and the Lower Colorado \nRiver Valley. The strongest winds are expected on Tuesday with gusts \nupwards of 30-45 mph. A Wind Advisory may be needed in future \nforecast updates, so stay tuned. This trough will not be as strong \nas the last one and H5 heights will only be around 567-564 dm (and \nwill be around 558-561 dm this weekend). So H5 heights will increase \nfrom this weekend allowing for temperatures to rise to near normal \nfor the beginning of the week. Afternoon high temperatures are \nforecasted to range from the mid 60s to low 70s across the lower \ndeserts and in the 50s to low 60s across the higher terrain areas. \nMorning lows will remain on the chilly side with most locations \nseeing lows in the 30s and low 40s with higher terrain areas and \nrural desert locations bottoming out in the upper 20s and low 30s. \nTemperatures have rose slightly and the coverage of sub-freezing \ntemperatures remains too low to warrant any additional freeze \nproducts, but we will need to keep an eye on it. \n\nFor the latter half of next week the ensemble models remain in good \nagreement that ridging will build back over our region. However, \nthey still disagree on the exact positioning and strength of the \nridge. Either way dry conditions are expected to continue though the \nend of next week with temperatures warming back above normal. \n\n&&\n\n.AVIATION...Updated at 0515Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nNo major aviation weather issues expected throughout the TAF\nperiod. Westerly winds will prevail through much of the period\nwith the typical diurnal easterly shift not anticipated overnight\ntonight. A more typical diurnal easterly shift will resume\nSaturday night. Overall wind speeds should remain light under 10\nkts. SCT-BKN cloud decks around 5-7 kft will give way to clearing\nskies during the day Saturday. \n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nNo aviation weather concerns under clear skies can be expected\nthroughout the TAF period. Winds will generally fluctuate between\nthe west and north with speeds aob 10 kts.\n\n&&\n\n.FIRE WEATHER... \nAs a cold front departs the region to the east, lingering showers\nwill remain over the far eastern districts through the mid-morning.\nTemperatures will drop into a below normal category this weekend\nand return to near normal during the first half of next week. \nAfternoon minimum humidities this weekend will generally fall into\na 25-50% range, drier across the western deserts. A second, dry \nweather system will further decrease humidity during the first \nhalf of next week. Overnight recoveries will generally remain in a\ngood to excellent category through the next week. The second \nweather system will also cause gusty winds across portions of SE \nCA and the vicinity of the Lower CO River Valley primarily on \nTuesday.\n\n&&\n\n.HYDROLOGY...Updated 12/04 2255Z. \nGila River: A Flood Warning remains in effect from Dateland to \nYuma. The most recent CBRFC forecast shows the gauge near Dome \nreaching action stage on Tuesday. These water levels will have \nthe potential to flood farm fields and low water crossings along \nthe river downstream from the dam. The downstream gauge near Dome \nhas yet to respond. \n\nSalt River: Flood Warnings are in effect through Monday morning \nfrom the confluence of the Verde and Salt rivers, downstream of \nthe Granite Reef Dam, and downstream of Tempe Town Lake due to \nreleases from these dams. These releases will result in increased \nflow through the Salt and will make recreation on or near the Salt\ndangerous. The increased flow will also have the potential to \nflood low water crossings downstream of the dams. Latest SRP \nreports show releases over Granite Reef Dam are still near 10000 \ncfs. \n\nVerde River: A Flood Warning will be in effect through Monday\nmorning downstream of Bartlett Dam due to releases from the dam. \nThe latest SRP report showed releases at Bartlett Dam have \ndecreased to 6000 cfs. An automated gauge just downstream of the \ndam shows a stage between 13 and 14 feet. This release will cause\nelevated flow through the Verde and will continue to make \nrecreation on or near river dangerous.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...Freeze Watch from late tonight through Sunday morning for AZZ534-\n     557-560-562.\n\nCA...None.\n&&\n\n$$\n\nSHORT TERM...Berislavich\nLONG TERM...Berislavich \nAVIATION...Lojero\nFIRE WEATHER...Whittock/Berislavich \nHYDROLOGY...Berislavich/Whittock/Lojero\n",
+    "issued_at": "2026-12-05T17:20:00+00:00",
+    "product_id": "5d86e512-f0e7-4b54-8530-cd76910d6020",
+    "text": "\n000\nFXUS65 KPSR 051720\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n1020 AM MST Sat Dec 5 2026\n\n.UPDATE...18Z Aviation Discussion\n\n&&\n\n.KEY MESSAGES...\n\n- Temperatures will cool further this weekend, reaching several \n  degrees below daily normals.\n\n- Some areas will flirt with freezing temperatures for the first\n  time of the season, especially by early Sunday morning, and so \n  a Freeze Watch will be in effect for those areas.\n\n- A passing dry weather system during the first half of next week\n  may result in locally windy conditions down the Lower Colorado \n  River Valley and portions of Southeast California.\n\n- Temperatures will warm to near normal by the beginning of next\n  week and go slightly above normal by the end of next week.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SUNDAY/... \nEarly this morning upper level water vapor satellite imagery \nshows a deep low pressure system centered over NE Utah with a \nshortwave moving through SE CA. This low pushed a cold front with \nshowers and some isolated thunderstorms through the region last \nnight. The cold front and associated showers are still lingering \nacross eastern portions of the CWA. Radar shows a broken line of \nlight showers across Pinal and southern Gila County. This \nactivity will continue to slowly progress eastward through the \nmorning will all activity exiting the CWA by the mid-morning. No \nthunderstorms are expected as MUCAPE values are less than 100 \nJ/kg. Additional rainfall accumulations will be light and \ngenerally under 0.20\". This system is ushering in a bunch of dry \nair. The SPC mesoanalysis shows PWATs around 0.5\" along the cold \nfront, but PWATs of 0.2-0.3\" are just to the north and west. With \nPWATs dropping into the 0.2-0.3\" range, dry conditions will return\nand continue into next week. \n\nIn addition the the much drier air, this system will be ushering in \na lot colder air. As a result, temperatures this weekend will fall \nbelow normal. Afternoon high temperatures are forecasted to be \naround 3-5 degrees below normal, with temperatures ranging from the \nmid 60s to near 70 degrees across SE CA and SW AZ, in the low to mid \n60s across the south-central AZ lower deserts, and in the 50s across \nthe higher terrain areas. Morning low temperatures will also be \non the chilly side, especially Sunday morning where some locations\nmay see their first freeze of the year. A Freeze Watch remains in\nplace for the northwest corner of Maricopa County (Wickenburg \narea), the Globe/Miami and San Carlos areas, and the Mazatzal \nMountains. The NBM shows the Wickenburg area, San Carlos area, and\nMazatzal Mountains having a 60-80% chance of seeing temperatures \nbelow freezing for Sunday morning. It only shows the Globe/Mimi \narea of having a 20-40% chance of going below freezing and this \nare may need to be dropped when the product is upgraded to a \nFreeze Warning. \n\n&&\n\n.LONG TERM /MONDAY THROUGH NEXT FRIDAY/... \nEnsemble members remain in good agreement that another Pacific \ntrough will move through the region during the first half of next \nweek, however there are still differences in the exact positioning \nof the trough. The ensemble models do remain in excellent agreement \nthat this trough will be a dry system and with no moisture in place \ndry conditions will continue for our region. While this system won't \nbring rain chances to our region it will bring breezy to locally \nwindy conditions to southeast California and the Lower Colorado \nRiver Valley. The strongest winds are expected on Tuesday with gusts \nupwards of 30-45 mph. A Wind Advisory may be needed in future \nforecast updates, so stay tuned. This trough will not be as strong \nas the last one and H5 heights will only be around 567-564 dm (and \nwill be around 558-561 dm this weekend). So H5 heights will increase \nfrom this weekend allowing for temperatures to rise to near normal \nfor the beginning of the week. Afternoon high temperatures are \nforecasted to range from the mid 60s to low 70s across the lower \ndeserts and in the 50s to low 60s across the higher terrain areas. \nMorning lows will remain on the chilly side with most locations \nseeing lows in the 30s and low 40s with higher terrain areas and \nrural desert locations bottoming out in the upper 20s and low 30s. \nTemperatures have rose slightly and the coverage of sub-freezing \ntemperatures remains too low to warrant any additional freeze \nproducts, but we will need to keep an eye on it. \n\nFor the latter half of next week the ensemble models remain in good \nagreement that ridging will build back over our region. However, \nthey still disagree on the exact positioning and strength of the \nridge. Either way dry conditions are expected to continue though the \nend of next week with temperatures warming back above normal. \n\n&&\n\n.AVIATION...Updated at 1720Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nNo major aviation concerns are expected during the TAF period.\nWinds will follow light and diurnal trends with speeds aob 10 kt.\nBeside some high clouds passing over the region during the back-\nhalf of the forecast window, skies will be mostly clear. There are\nhints that areas of patchy FG may develop Sunday morning around\nthe metro, but confidence regarding direct impacts at the\nterminals is low so any mention of reduced VIS has been omitted \nfrom the TAFs at this time. \n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nNo aviation concerns are expected during the next 24 hours.\nN/NW'rly winds will be favored at both terminals through this\nevening with speeds generally aob 12 kt. Beside some high clouds\npassing over the region tonight, skies will be mostly clear.\n\n&&\n\n.FIRE WEATHER... \nAs a cold front departs the region to the east, lingering showers\nwill remain over the far eastern districts through the mid-morning.\nTemperatures will drop into a below normal category this weekend\nand return to near normal during the first half of next week. \nAfternoon minimum humidities this weekend will generally fall into\na 25-50% range, drier across the western deserts. A second, dry \nweather system will further decrease humidity during the first \nhalf of next week. Overnight recoveries will generally remain in a\ngood to excellent category through the next week. The second \nweather system will also cause gusty winds across portions of SE \nCA and the vicinity of the Lower CO River Valley primarily on \nTuesday.\n\n&&\n\n.HYDROLOGY...Updated 12/04 2255Z. \nGila River: A Flood Warning remains in effect from Dateland to \nYuma. The most recent CBRFC forecast shows the gauge near Dome \nreaching action stage on Tuesday. These water levels will have \nthe potential to flood farm fields and low water crossings along \nthe river downstream from the dam. The downstream gauge near Dome \nhas yet to respond. \n\nSalt River: Flood Warnings are in effect through Monday morning \nfrom the confluence of the Verde and Salt rivers, downstream of \nthe Granite Reef Dam, and downstream of Tempe Town Lake due to \nreleases from these dams. These releases will result in increased \nflow through the Salt and will make recreation on or near the Salt\ndangerous. The increased flow will also have the potential to \nflood low water crossings downstream of the dams. Latest SRP \nreports show releases over Granite Reef Dam are still near 10000 \ncfs. \n\nVerde River: A Flood Warning will be in effect through Monday\nmorning downstream of Bartlett Dam due to releases from the dam. \nThe latest SRP report showed releases at Bartlett Dam have \ndecreased to 6000 cfs. An automated gauge just downstream of the \ndam shows a stage between 13 and 14 feet. This release will cause\nelevated flow through the Verde and will continue to make \nrecreation on or near river dangerous.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...Freeze Watch from late tonight through Sunday morning for AZZ534-\n     557-560-562.\n\nCA...None.\n&&\n\n$$\n\nSHORT TERM...Berislavich\nLONG TERM...Berislavich \nAVIATION...RW\nFIRE WEATHER...Whittock/Berislavich \nHYDROLOGY...Berislavich/Whittock/Lojero\n",
     "risk": "LOW",
     "high_terms": [],
     "convective_terms": [
@@ -260,8 +152,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-05T11:33:55+00:00",
-    "prior_time_utc": "2026-12-05T11:03:55+00:00",
+    "latest_time_utc": "2026-12-05T20:00:59+00:00",
+    "prior_time_utc": "2026-12-05T19:30:59+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -286,27 +178,180 @@
     "image_url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer/exportImage?bbox=-112.7035%2C32.7278%2C-111.3035%2C34.1278&bboxSR=4326&imageSR=4326&size=720%2C520&format=png32&transparent=true&f=image",
     "source": "NWS MRMS base reflectivity image service"
   },
-  "model_available": false,
-  "markets": [],
+  "model_available": true,
+  "markets": [
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-B64.5",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be 64-65\u00b0 on Dec 5, 2026?",
+      "subtitle": "64\u00b0 to 65\u00b0",
+      "strike_type": "between",
+      "floor_strike": 64.0,
+      "cap_strike": 65.0,
+      "yes_bid": 0.83,
+      "yes_ask": 0.86,
+      "last_price": 0.86,
+      "market_mid": 0.845,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0.6186770428015564,
+      "edge_vs_ask": -0.24132295719844354,
+      "difference": -0.22632295719844353
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-B62.5",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be 62-63\u00b0 on Dec 5, 2026?",
+      "subtitle": "62\u00b0 to 63\u00b0",
+      "strike_type": "between",
+      "floor_strike": 62.0,
+      "cap_strike": 63.0,
+      "yes_bid": 0.08,
+      "yes_ask": 0.1,
+      "last_price": 0.1,
+      "market_mid": 0.09,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0.26848249027237353,
+      "edge_vs_ask": 0.16848249027237353,
+      "difference": 0.17848249027237353
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-B66.5",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be 66-67\u00b0 on Dec 5, 2026?",
+      "subtitle": "66\u00b0 to 67\u00b0",
+      "strike_type": "between",
+      "floor_strike": 66.0,
+      "cap_strike": 67.0,
+      "yes_bid": 0.02,
+      "yes_ask": 0.03,
+      "last_price": 0.04,
+      "market_mid": 0.025,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0.11284046692607003,
+      "edge_vs_ask": 0.08284046692607003,
+      "difference": 0.08784046692607003
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-B60.5",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be 60-61\u00b0 on Dec 5, 2026?",
+      "subtitle": "60\u00b0 to 61\u00b0",
+      "strike_type": "between",
+      "floor_strike": 60.0,
+      "cap_strike": 61.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-T67",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be >67\u00b0 on Dec 5, 2026?",
+      "subtitle": "68\u00b0 or above",
+      "strike_type": "greater",
+      "floor_strike": 67.0,
+      "cap_strike": null,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC05-T60",
+      "event_ticker": "KXHIGHTPHX-26DEC05",
+      "title": "Will the maximum temperature be <60\u00b0 on Dec 5, 2026?",
+      "subtitle": "59\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 60.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-06T07:00:00Z",
+      "occurrence_datetime": "2026-12-06T15:00:00Z",
+      "updated_time": "2026-12-04T15:00:02.101063Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    }
+  ],
+  "model_method": "nws_anchored",
+  "model_bundle": "h13.joblib",
+  "observed_floor_f": 62.059999999999995,
+  "model_predicted_high_f": 64.0,
+  "model_correction_f": 0.0,
+  "likely_low_f": 63,
+  "likely_high_f": 66,
+  "confidence": "MEDIUM",
+  "model_mae_f": 0.8944904025804554,
+  "distribution": {
+    "62": 0.04345006485084306,
+    "63": 0.22503242542153049,
+    "64": 0.39364461738002593,
+    "65": 0.22503242542153049,
+    "66": 0.08236057068741892,
+    "67": 0.0304798962386511
+  },
+  "bucket_probability_total": 1.0,
+  "largest_model_ask_gap": {
+    "ticker": "KXHIGHTPHX-26DEC05-B62.5",
+    "event_ticker": "KXHIGHTPHX-26DEC05",
+    "title": "Will the maximum temperature be 62-63\u00b0 on Dec 5, 2026?",
+    "subtitle": "62\u00b0 to 63\u00b0",
+    "strike_type": "between",
+    "floor_strike": 62.0,
+    "cap_strike": 63.0,
+    "yes_bid": 0.08,
+    "yes_ask": 0.1,
+    "last_price": 0.1,
+    "market_mid": 0.09,
+    "close_time": "2026-12-06T07:00:00Z",
+    "occurrence_datetime": "2026-12-06T15:00:00Z",
+    "updated_time": "2026-12-04T15:00:02.101063Z",
+    "model_probability": 0.26848249027237353,
+    "edge_vs_ask": 0.16848249027237353,
+    "difference": 0.17848249027237353
+  },
+  "research_status": "LARGE MODEL/MARKET GAP",
   "satellite": {
     "available": true,
-    "risk": "LOW",
-    "summary": "Observed KPHX sky cover suggests limited cloud shading",
-    "latest_cloud_fraction": 0.25,
-    "mean_cloud_fraction_2h": 0.25,
+    "risk": "MEDIUM",
+    "summary": "Meaningful cloud shading is present or increasing at KPHX",
+    "latest_cloud_fraction": 0.5,
+    "mean_cloud_fraction_2h": 0.5,
     "cloud_fraction_trend_2h": 0.0,
-    "latest_cloud_fraction_below_20000": 0.25,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263391020_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-05T10:20:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263391020_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-05T10:20:00+00:00",
+    "latest_cloud_fraction_below_20000": 0.5,
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263391950_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-05T19:50:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263392000_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-05T20:00:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-05T04:44:51.002032-07:00",
+    "collected_at_local": "2026-12-05T13:18:45.508412-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -346,7 +391,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 57.92
+    "observed_floor_f": 62.059999999999995
   },
   "wethr_observed_high": {
     "available": false,
@@ -354,11 +399,10 @@
     "omo_informed": false,
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws"
   },
-  "research_status": "WAITING FOR 8:00 AM MODEL",
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-05T05:05:00-07:00",
+  "next_update_local": "2026-12-05T13:20:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -517,6 +561,15 @@
       "latest_temp_f": 53.0,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
+      "nws_am_forecast_high_f": 64.0,
+      "weather_risk": "LOW"
+    },
+    {
+      "checkpoint_hour": 13.0,
+      "latest_precise_temp_f": 62.059999999999995,
+      "latest_temp_f": 62.0,
+      "six_hour_max_f": 57.0,
+      "model_predicted_high_f": 64.0,
       "nws_am_forecast_high_f": 64.0,
       "weather_risk": "LOW"
     }
