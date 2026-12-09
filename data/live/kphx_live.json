@@ -1,17 +1,17 @@
 {
   "date": "2026-12-09",
-  "updated_at_local": "2026-12-09T05:58:23.097308-07:00",
-  "latest_metar_time": "2026-12-09T05:51:00-07:00",
-  "latest_temp_f": 46.94,
-  "latest_precise_temp_f": 46.94,
-  "latest_dewpoint_f": 28.94,
+  "updated_at_local": "2026-12-09T09:22:39.956222-07:00",
+  "latest_metar_time": "2026-12-09T08:51:00-07:00",
+  "latest_temp_f": 51.0,
+  "latest_precise_temp_f": 51.08,
+  "latest_dewpoint_f": 33.0,
   "raw_metar_peak_f": 51.08,
   "precise_metar_peak_f": 51.08,
   "six_hour_max_f": null,
   "six_hour_max_report_time": "2026-12-09T04:51:00-07:00",
   "nws_am_forecast_high_f": 68.0,
   "nws_am_issued_at": "2026-12-09T04:01:00-07:00",
-  "checkpoint_hour": null,
+  "checkpoint_hour": 9,
   "weather_risk": "LOW",
   "weather_reasons": [
     "No major live weather disruption signal"
@@ -25,38 +25,6 @@
   "nws_live_forecast": {
     "available": true,
     "hours": [
-      {
-        "time": "2026-12-09T05:00:00-07:00",
-        "temp_f": 43.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Clear",
-        "wind_speed": "5 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-09T06:00:00-07:00",
-        "temp_f": 42.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-09T07:00:00-07:00",
-        "temp_f": 42.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NNE"
-      },
-      {
-        "time": "2026-12-09T08:00:00-07:00",
-        "temp_f": 43.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NNE"
-      },
       {
         "time": "2026-12-09T09:00:00-07:00",
         "temp_f": 48.0,
@@ -161,22 +129,6 @@
     "max_sky_cover_pct": 5.0,
     "sky_hours": [
       {
-        "time": "2026-12-09T05:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-09T06:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-09T07:00:00-07:00",
-        "sky_cover_pct": 2.0
-      },
-      {
-        "time": "2026-12-09T08:00:00-07:00",
-        "sky_cover_pct": 3.0
-      },
-      {
         "time": "2026-12-09T09:00:00-07:00",
         "sky_cover_pct": 2.0
       },
@@ -244,15 +196,10 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-09T11:54:01+00:00",
-    "prior_time_utc": "2026-12-09T11:24:01+00:00",
+    "latest_time_utc": "2026-12-09T11:54:55+00:00",
+    "prior_time_utc": "2026-12-09T11:24:55+00:00",
     "current": {
-      "echo_fraction_by_radius": {
-        "0": 0.0,
-        "10": 0.0,
-        "25": 0.0,
-        "50": 0.0
-      },
+      "echo_fraction_by_radius": {},
       "nearest_echo_miles": null
     },
     "prior": {
@@ -270,27 +217,195 @@
     "image_url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer/exportImage?bbox=-112.7035%2C32.7278%2C-111.3035%2C34.1278&bboxSR=4326&imageSR=4326&size=720%2C520&format=png32&transparent=true&f=image",
     "source": "NWS MRMS base reflectivity image service"
   },
-  "model_available": false,
-  "markets": [],
+  "model_available": true,
+  "markets": [
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-B67.5",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be 67-68\u00b0 on Dec 9, 2026?",
+      "subtitle": "67\u00b0 to 68\u00b0",
+      "strike_type": "between",
+      "floor_strike": 67.0,
+      "cap_strike": 68.0,
+      "yes_bid": 0.08,
+      "yes_ask": 0.09,
+      "last_price": 0.08,
+      "market_mid": 0.08499999999999999,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0.4588026081802016,
+      "edge_vs_ask": 0.3688026081802016,
+      "difference": 0.3738026081802016
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-B65.5",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be 65-66\u00b0 on Dec 9, 2026?",
+      "subtitle": "65\u00b0 to 66\u00b0",
+      "strike_type": "between",
+      "floor_strike": 65.0,
+      "cap_strike": 66.0,
+      "yes_bid": 0.01,
+      "yes_ask": 0.02,
+      "last_price": 0.02,
+      "market_mid": 0.015,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0.2928275044457617,
+      "edge_vs_ask": 0.2728275044457617,
+      "difference": 0.2778275044457617
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-B69.5",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be 69-70\u00b0 on Dec 9, 2026?",
+      "subtitle": "69\u00b0 to 70\u00b0",
+      "strike_type": "between",
+      "floor_strike": 69.0,
+      "cap_strike": 70.0,
+      "yes_bid": 0.78,
+      "yes_ask": 0.84,
+      "last_price": 0.83,
+      "market_mid": 0.81,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0.1268524007113219,
+      "edge_vs_ask": -0.7131475992886781,
+      "difference": -0.6831475992886782
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-T65",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be <65\u00b0 on Dec 9, 2026?",
+      "subtitle": "64\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 65.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0.0936573799644339,
+      "edge_vs_ask": 0.08365737996443391,
+      "difference": 0.0886573799644339
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-B71.5",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be 71-72\u00b0 on Dec 9, 2026?",
+      "subtitle": "71\u00b0 to 72\u00b0",
+      "strike_type": "between",
+      "floor_strike": 71.0,
+      "cap_strike": 72.0,
+      "yes_bid": 0.08,
+      "yes_ask": 0.09,
+      "last_price": 0.09,
+      "market_mid": 0.08499999999999999,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0.027860106698280974,
+      "edge_vs_ask": -0.062139893301719026,
+      "difference": -0.05713989330171902
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC09-T72",
+      "event_ticker": "KXHIGHTPHX-26DEC09",
+      "title": "Will the maximum temperature be >72\u00b0 on Dec 9, 2026?",
+      "subtitle": "73\u00b0 or above",
+      "strike_type": "greater",
+      "floor_strike": 72.0,
+      "cap_strike": null,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-10T07:00:00Z",
+      "occurrence_datetime": "2026-12-10T15:00:00Z",
+      "updated_time": "2026-12-08T15:00:03.75646Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    }
+  ],
+  "model_method": "nws_anchored",
+  "model_bundle": "h09.joblib",
+  "observed_floor_f": 51.08,
+  "model_predicted_high_f": 67.12487182515673,
+  "model_correction_f": -0.8751281748432689,
+  "likely_low_f": 65,
+  "likely_high_f": 69,
+  "confidence": "MEDIUM",
+  "model_mae_f": 1.0918290099388068,
+  "distribution": {
+    "51": 0.004149377593360996,
+    "52": 0.004149377593360996,
+    "53": 0.004149377593360996,
+    "54": 0.004149377593360996,
+    "55": 0.004149377593360996,
+    "56": 0.004149377593360996,
+    "57": 0.004149377593360996,
+    "58": 0.004149377593360996,
+    "59": 0.004149377593360996,
+    "60": 0.004149377593360996,
+    "61": 0.004149377593360996,
+    "62": 0.016004742145820986,
+    "63": 0.016004742145820986,
+    "64": 0.016004742145820986,
+    "65": 0.1108476585655009,
+    "66": 0.18197984588026084,
+    "67": 0.31238885595732074,
+    "68": 0.14641375222288086,
+    "69": 0.09899229401304091,
+    "70": 0.027860106698280974,
+    "71": 0.027860106698280974
+  },
+  "bucket_probability_total": 1.0,
+  "largest_model_ask_gap": {
+    "ticker": "KXHIGHTPHX-26DEC09-B67.5",
+    "event_ticker": "KXHIGHTPHX-26DEC09",
+    "title": "Will the maximum temperature be 67-68\u00b0 on Dec 9, 2026?",
+    "subtitle": "67\u00b0 to 68\u00b0",
+    "strike_type": "between",
+    "floor_strike": 67.0,
+    "cap_strike": 68.0,
+    "yes_bid": 0.08,
+    "yes_ask": 0.09,
+    "last_price": 0.08,
+    "market_mid": 0.08499999999999999,
+    "close_time": "2026-12-10T07:00:00Z",
+    "occurrence_datetime": "2026-12-10T15:00:00Z",
+    "updated_time": "2026-12-08T15:00:03.75646Z",
+    "model_probability": 0.4588026081802016,
+    "edge_vs_ask": 0.3688026081802016,
+    "difference": 0.3738026081802016
+  },
+  "research_status": "LARGE MODEL/MARKET GAP",
   "satellite": {
     "available": true,
     "risk": "LOW",
     "summary": "Observed KPHX sky cover suggests limited cloud shading",
     "latest_cloud_fraction": 0.0,
-    "mean_cloud_fraction_2h": 0.0,
+    "mean_cloud_fraction_2h": 0.08333333333333333,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263431230_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-09T12:30:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263431230_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-09T12:30:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263431550_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-09T15:50:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263431600_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-09T16:00:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-09T05:58:16.853166-07:00",
+    "collected_at_local": "2026-12-09T09:22:35.680192-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -338,11 +453,10 @@
     "omo_informed": false,
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws"
   },
-  "research_status": "WAITING FOR 8:00 AM MODEL",
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-09T06:05:00-07:00",
+  "next_update_local": "2026-12-09T09:35:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -497,19 +611,19 @@
   "progression": [
     {
       "checkpoint_hour": null,
-      "latest_precise_temp_f": 48.92,
-      "latest_temp_f": 49.0,
+      "latest_precise_temp_f": 46.94,
+      "latest_temp_f": 46.94,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
       "nws_am_forecast_high_f": 68.0,
       "weather_risk": "LOW"
     },
     {
-      "checkpoint_hour": null,
-      "latest_precise_temp_f": 46.94,
-      "latest_temp_f": 46.94,
+      "checkpoint_hour": 9.0,
+      "latest_precise_temp_f": 51.08,
+      "latest_temp_f": 51.0,
       "six_hour_max_f": null,
-      "model_predicted_high_f": null,
+      "model_predicted_high_f": 67.12487182515673,
       "nws_am_forecast_high_f": 68.0,
       "weather_risk": "LOW"
     }
