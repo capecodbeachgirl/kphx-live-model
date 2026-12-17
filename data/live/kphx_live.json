@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_local": "2026-12-17T02:19:16.546780-07:00",
+  "updated_at_local": "2026-12-17T02:36:15.136951-07:00",
   "latest_metar_time": "2026-12-17T01:51:00-07:00",
   "latest_temp_f": 49.0,
   "latest_precise_temp_f": 48.92,
@@ -280,8 +280,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-17T09:04:59+00:00",
-    "prior_time_utc": "2026-12-17T08:34:59+00:00",
+    "latest_time_utc": "2026-12-17T09:26:56+00:00",
+    "prior_time_utc": "2026-12-17T08:56:56+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -316,17 +316,17 @@
     "mean_cloud_fraction_2h": 0.0,
     "cloud_fraction_trend_2h": null,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263510850_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-17T08:50:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263510900_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-17T09:00:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263510910_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-17T09:10:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263510910_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-17T09:10:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-17T02:19:06.801902-07:00",
+    "collected_at_local": "2026-12-17T02:36:02.974495-07:00",
     "models": {
       "HRRR": {
         "available": false,
