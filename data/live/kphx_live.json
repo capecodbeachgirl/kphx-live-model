@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at_local": "2026-12-17T12:31:15.309625-07:00",
+  "updated_at_local": "2026-12-17T12:42:37.559778-07:00",
   "latest_metar_time": "2026-12-17T11:51:00-07:00",
   "latest_temp_f": 65.0,
   "latest_precise_temp_f": 64.94,
@@ -160,8 +160,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-17T19:04:58+00:00",
-    "prior_time_utc": "2026-12-17T18:34:58+00:00",
+    "latest_time_utc": "2026-12-17T19:37:33+00:00",
+    "prior_time_utc": "2026-12-17T19:07:33+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -196,16 +196,16 @@
       "strike_type": "between",
       "floor_strike": 71.0,
       "cap_strike": 72.0,
-      "yes_bid": 0.72,
-      "yes_ask": 0.75,
-      "last_price": 0.74,
-      "market_mid": 0.735,
+      "yes_bid": 0.64,
+      "yes_ask": 0.67,
+      "last_price": 0.66,
+      "market_mid": 0.655,
       "close_time": "2026-12-18T06:59:00Z",
       "occurrence_datetime": "2026-12-18T15:00:00Z",
       "updated_time": "2026-12-16T15:00:02.128367Z",
       "model_probability": 0.5034013605442177,
-      "edge_vs_ask": -0.2465986394557823,
-      "difference": -0.2315986394557823
+      "edge_vs_ask": -0.16659863945578235,
+      "difference": -0.15159863945578234
     },
     {
       "ticker": "KXHIGHTPHX-26DEC17-B69.5",
@@ -234,16 +234,16 @@
       "strike_type": "between",
       "floor_strike": 73.0,
       "cap_strike": 74.0,
-      "yes_bid": 0.2,
-      "yes_ask": 0.26,
-      "last_price": 0.25,
-      "market_mid": 0.23,
+      "yes_bid": 0.3,
+      "yes_ask": 0.34,
+      "last_price": 0.33,
+      "market_mid": 0.32,
       "close_time": "2026-12-18T06:59:00Z",
       "occurrence_datetime": "2026-12-18T15:00:00Z",
       "updated_time": "2026-12-16T15:00:02.128367Z",
       "model_probability": 0.1447124304267161,
-      "edge_vs_ask": -0.1152875695732839,
-      "difference": -0.0852875695732839
+      "edge_vs_ask": -0.19528756957328391,
+      "difference": -0.1752875695732839
     },
     {
       "ticker": "KXHIGHTPHX-26DEC17-T69",
@@ -356,15 +356,15 @@
     "latest_cloud_fraction_below_20000": 0.0,
     "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263511910_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
     "geocolor_time_utc": "2026-12-17T19:10:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263511910_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-17T19:10:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263511920_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-17T19:20:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-17T12:30:50.815904-07:00",
+    "collected_at_local": "2026-12-17T12:42:05.248132-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -415,7 +415,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-17T12:35:00-07:00",
+  "next_update_local": "2026-12-17T12:50:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
