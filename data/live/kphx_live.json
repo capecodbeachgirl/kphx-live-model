@@ -1,17 +1,17 @@
 {
   "date": "2026-12-18",
-  "updated_at_local": "2026-12-18T12:43:34.950327-07:00",
-  "latest_metar_time": "2026-12-18T11:51:00-07:00",
-  "latest_temp_f": 62.0,
-  "latest_precise_temp_f": 62.059999999999995,
-  "latest_dewpoint_f": 28.0,
-  "raw_metar_peak_f": 62.0,
-  "precise_metar_peak_f": 62.059999999999995,
+  "updated_at_local": "2026-12-18T15:59:09.655966-07:00",
+  "latest_metar_time": "2026-12-18T15:51:00-07:00",
+  "latest_temp_f": 69.98,
+  "latest_precise_temp_f": 69.98,
+  "latest_dewpoint_f": 26.060000000000002,
+  "raw_metar_peak_f": 69.98,
+  "precise_metar_peak_f": 69.98,
   "six_hour_max_f": 59,
   "six_hour_max_report_time": "2026-12-18T10:51:00-07:00",
   "nws_am_forecast_high_f": 70.0,
   "nws_am_issued_at": "2026-12-18T04:01:00-07:00",
-  "checkpoint_hour": 12,
+  "checkpoint_hour": 16,
   "weather_risk": "MEDIUM",
   "weather_reasons": [
     "Phoenix NWS discussion contains a convective/monsoon signal"
@@ -25,30 +25,6 @@
   "nws_live_forecast": {
     "available": true,
     "hours": [
-      {
-        "time": "2026-12-18T12:00:00-07:00",
-        "temp_f": 64.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "5 mph",
-        "wind_direction": "NE"
-      },
-      {
-        "time": "2026-12-18T13:00:00-07:00",
-        "temp_f": 67.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "0 mph",
-        "wind_direction": ""
-      },
-      {
-        "time": "2026-12-18T14:00:00-07:00",
-        "temp_f": 70.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "0 mph",
-        "wind_direction": ""
-      },
       {
         "time": "2026-12-18T15:00:00-07:00",
         "temp_f": 70.0,
@@ -105,18 +81,6 @@
     "max_sky_cover_pct": 4.0,
     "sky_hours": [
       {
-        "time": "2026-12-18T12:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-18T13:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-18T14:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
         "time": "2026-12-18T15:00:00-07:00",
         "sky_cover_pct": 1.0
       },
@@ -148,9 +112,9 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-18T17:00:00+00:00",
-    "product_id": "3d0c72df-fc2e-432d-a667-128c74187a48",
-    "text": "\n000\nFXUS65 KPSR 181700\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n1000 AM MST Fri Dec 18 2026\n\n.UPDATE...Updated Aviation Discussion.\n\n&&\n\n.KEY MESSAGES...\n\n- High pressure will remain over the region through the weekend\n  keeping temperatures slightly above normal and tranquil weather\n  conditions in place.\n \n- Breezy to windy conditions are expected on Monday and Tuesday \n  as well as light precipitation chances mainly across the Arizona\n  High Terrain.\n\n- Much colder temperatures are expected during the latter half of\n  next week with low temperatures reaching the freezing mark for \n  a good portion of the Arizona lower deserts.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SUNDAY/... \nA stagnant weather pattern continues across the Southwestern U.S.\nwith ridging forecast to persist through the weekend. H5 heights\nhave stabilized between 576-578dm, or just shy of the 90th\npercentile of climatology, and will persist in that range through\nearly Saturday night. Temperatures have been slowly trending\nupward in response to the higher heights aloft, but due to overall\nweak mixing and the fact we are essentially at minimum daylength\n(9 hrs 56 mins), not much additional boundary layer warming is\nanticipated. Daytime highs through Sunday are forecast to mostly\nremain in the lower 70s, but the NBM is indicating some potential\nof reaching 75 degrees on Sunday. Overnight lows will improve\nslightly gaining another 2-4 degrees, but still hovering around\nthe normal range. \n\n&&\n\n.LONG TERM /MONDAY THROUGH NEXT FRIDAY/...\nA significant pattern change next week will bring our coldest\ntemperatures so far this season and potentially the coldest in\nseveral years. A polar air mass is forecast to surge \nsoutheastward from the northern Pacific and Alaska this weekend \neventually blasting through the Desert Southwest late Monday into \nearly Tuesday. Guidance remains in very good agreement showing a \ndeep trough tracking through the Western U.S. early next week, \nincluding the Desert Southwest for late Monday/early Tuesday. \n\nAs the system begins to move into our region on Monday, winds will \nincrease and become quite gusty, particularly across southeast\nCalifornia and over the Arizona high terrain. Advisory level winds\nwith gusts as high as 45-50 mph look to be possible Monday\nafternoon/evening across western Imperial County. A strong cold\nfront is then shown to quickly push through from west to east from\nMonday afternoon through Monday night with temperatures falling\nfrom around 70 degrees late Monday afternoon to well into the 40s\nby midnight. Overnight lows Tuesday morning are even likely to dip\ninto the 30s for a good portion of the lower deserts, even as\nbreezy to windy conditions continue to prevail. Guidance is also \nshowing wind chills dipping into the mid to upper 20s for some \nlower desert areas Tuesday morning. \n\nThe advancing cold front and associated upper level shortwave\nshould also be enough to generate some shower activity as early \nas Monday afternoon across the Arizona high terrain, but more \nlikely Monday evening. Forecast moisture levels have improved \nslightly from yesterday's model runs, but we anticipate only a \nbrief 3-6 hour window of enough moisture along and ahead of the \nfront for the Arizona lower deserts for any isolated shower \nactivity to form. Better forcing and slightly better moisture \nshould allow for more widespread shower activity to be possible \nacross the high terrain north and east of Phoenix during the \nlatter half of Monday. Enough lingering warm air should keep most \nof this precipitation as rain, but with snow levels quickly \nfalling in the evening a change over to snow is likely above 5000 \nfeet. A quick inch or two of snow may be possible for elevations \nabove 5500-6000 feet Monday evening. \n\nThe post-frontal air mass on Tuesday is expected to be quite cold,\nespecially for this time of year. NBM forecast highs on Tuesday\nfall to between 55-60 degrees for the lower deserts with gusty\nwinds of 20-30 mph at times. We advise breaking out the heavier \nwinter jackets beginning Tuesday with little to no improvement in \ntemperatures through at least next Thursday. Winds should begin to\ndiminish in most areas Tuesday night and this will allow for even\ncolder overnight temperatures. Forecast lows Wednesday morning do\nshow some areas reaching the freezing mark, particularly for more\nrural lower desert areas.\n\nBreezy to windy conditions will continue to be an issue across \nsoutheast California and southwest Arizona into Wednesday before \nthe gradient finally fully relaxes by Thursday. The coldest days \nshould be next Wednesday and Thursday with daytime highs mostly in\nthe mid 50s. Thursday morning should be the coldest morning with \nNBM forecast lows from the teens in the Arizona high terrain east\nof Phoenix to at most the 30s for the lower deserts. We \nanticipate a good portion of the Arizona lower deserts to dip into\nthe lower 30s, including much of the Phoenix metro, with some \nareas dipping into the mid to upper 20s. The current forecast low \nfor KPHX Thursday morning is 33 degrees, which would be our \ncoldest low during the month of December since 2010 when it \nreached 32 degrees. Temperatures should quickly moderate \nbeginning next Friday as ridging is favored to push back into the\nregion.\n\n&&\n\n.AVIATION...Updated at 1700Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT: \nNo aviation weather concerns under clear skies can be expected\nthrough the forecast period. Winds will be light, aob 7 kts, and \nfollow diurnal trends. There will likely be a gradual shift out of\nthe W-NW first at KDVT and KIWA this afternoon, followed by KPHX \naround 23Z-00Z. Winds will return to the east late this evening.\n\nSoutheast California/Southwest Arizona including KIPL and KBLH: \nNo aviation weather concerns will exist through the TAF period\nunder clear skies. Winds will fluctuate between between W to NW at\nKIPL and N to NW at KBLH. Overall speeds will be light, generally\naround 6 kts or less, although a period of elevated winds around \n8-10 kts will be possible at KBLH this afternoon.\n\n&&\n\n.FIRE WEATHER... \nHigh pressure over the region will keep temperatures slightly \nabove normal through the weekend with dry conditions remaining in\nplace. Expect daily MinRHs of 15-20% across the lower deserts to \n20-25% over higher terrain areas through Sunday before improving\nbriefly on Monday. Some occasional breeziness will again occur\ntoday across the lower Colorado River Valley and the Arizona high\nterrain before winds turn light areawide this weekend. A weather \nsystem passing through the region early next week will bring \nlocally windy conditions and high terrain shower chances.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...None.\nCA...None.\n&&\n\n$$\n\nSHORT TERM...Kuhlman\nLONG TERM...Kuhlman\nAVIATION...Smith/Salerno\nFIRE WEATHER...Kuhlman\n",
+    "issued_at": "2026-12-18T19:53:00+00:00",
+    "product_id": "454b0f0d-4c2e-438f-ae10-b4ea78bf1c8e",
+    "text": "\n000\nFXUS65 KPSR 181953\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n1253 PM MST Fri Dec 18 2026\n\n.KEY MESSAGES...\n\n- High pressure will remain over the region through the weekend\n  keeping temperatures above normal and tranquil weather \n  conditions in place.\n \n- Breezy to windy conditions are expected on Monday and Tuesday \n  as well as light precipitation chances mainly across the Arizona\n  High Terrain.\n\n- Much colder temperatures are expected during the latter half of\n  next week with low temperatures reaching the freezing mark for \n  a good portion of the Arizona lower deserts.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SUNDAY/... \nUpper-level ridging will continue to remain in place across the \nDesert Southwest through the weekend. This will keep dry and \ntranquil conditions in place as well as result in temperatures to\ntop out several degrees above normal. Afternoon high temperatures\ntoday across much of the lower deserts will top out in the low \n70s with slight warming into the mid 70s over the weekend as 850 \nmb temperatures warm 1-3 degrees Celsius with the ridge axis \nmoving overhead. Overnight and early morning low temperatures \nthrough the weekend will also warm slightly, but still hover \naround the normal range. \n\n&&\n\n.LONG TERM /MONDAY THROUGH NEXT FRIDAY/...\nA significant pattern change next week will bring our coldest\ntemperatures so far this season and potentially the coldest in\nseveral years. A polar air mass is forecast to surge \nsoutheastward from the northern Pacific and Alaska this weekend \neventually blasting through the Desert Southwest late Monday into \nearly Tuesday. Guidance remains in very good agreement showing a \ndeep trough tracking through the Western U.S. early next week, \nincluding the Desert Southwest for late Monday/early Tuesday. \n\nAs the system begins to move into our region on Monday, winds will \nincrease and become quite gusty, particularly across southeast\nCalifornia and over the Arizona high terrain. Advisory level winds\nwith gusts as high as 45-50 mph look to be possible Monday\nafternoon/evening across western Imperial County. A strong cold\nfront is then shown to quickly push through from west to east from\nMonday afternoon through Monday night with temperatures falling\nfrom around 70 degrees late Monday afternoon to well into the 40s\nby midnight. Overnight lows Tuesday morning are even likely to dip\ninto the 30s for a good portion of the lower deserts, even as\nbreezy to windy conditions continue to prevail. Guidance is also \nshowing wind chills dipping into the mid to upper 20s for some \nlower desert areas Tuesday morning. \n\nThe advancing cold front and associated upper level shortwave\nshould also be enough to generate some shower activity as early \nas Monday afternoon across the Arizona high terrain, but more \nlikely Monday evening. Forecast moisture levels have improved \nslightly from yesterday's model runs, but we anticipate only a \nbrief 3-6 hour window of enough moisture along and ahead of the \nfront for the Arizona lower deserts for any isolated shower \nactivity to form. Better forcing and slightly better moisture \nshould allow for more widespread shower activity to be possible \nacross the high terrain north and east of Phoenix during the \nlatter half of Monday. Enough lingering warm air should keep most \nof this precipitation as rain, but with snow levels quickly \nfalling in the evening a change over to snow is likely above 5000 \nfeet. A quick inch or two of snow may be possible for elevations \nabove 5500-6000 feet Monday evening. \n\nThe post-frontal air mass on Tuesday is expected to be quite cold,\nespecially for this time of year. NBM forecast highs on Tuesday\nfall to between 55-60 degrees for the lower deserts with gusty\nwinds of 20-30 mph at times. We advise breaking out the heavier \nwinter jackets beginning Tuesday with little to no improvement in \ntemperatures through at least next Thursday. Winds should begin to\ndiminish in most areas Tuesday night and this will allow for even\ncolder overnight temperatures. Forecast lows Wednesday morning do\nshow some areas reaching the freezing mark, particularly for more\nrural lower desert areas.\n\nBreezy to windy conditions will continue to be an issue across \nsoutheast California and southwest Arizona into Wednesday before \nthe gradient finally fully relaxes by Thursday. The coldest days \nshould be next Wednesday and Thursday with daytime highs mostly in\nthe mid 50s. Thursday morning should be the coldest morning with \nNBM forecast lows from the teens in the Arizona high terrain east\nof Phoenix to at most the 30s for the lower deserts. We \nanticipate a good portion of the Arizona lower deserts to dip into\nthe lower 30s, including much of the Phoenix metro, with some \nareas dipping into the mid to upper 20s. The current forecast low \nfor KPHX Thursday morning is 33 degrees, which would be our \ncoldest low during the month of December since 2010 when it \nreached 32 degrees. Temperatures should quickly moderate \nbeginning next Friday as ridging is favored to push back into the\nregion.\n\n&&\n\n.AVIATION...Updated at 1700Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT: \nNo aviation weather concerns under clear skies can be expected\nthrough the forecast period. Winds will be light, aob 7 kts, and \nfollow diurnal trends. There will likely be a gradual shift out of\nthe W-NW first at KDVT and KIWA this afternoon, followed by KPHX \naround 23Z-00Z. Winds will return to the east late this evening.\n\nSoutheast California/Southwest Arizona including KIPL and KBLH: \nNo aviation weather concerns will exist through the TAF period\nunder clear skies. Winds will fluctuate between between W to NW at\nKIPL and N to NW at KBLH. Overall speeds will be light, generally\naround 6 kts or less, although a period of elevated winds around \n8-10 kts will be possible at KBLH this afternoon.\n\n&&\n\n.FIRE WEATHER... \nHigh pressure over the region will keep temperatures above normal\nthrough the weekend with dry conditions remaining in place. \nExpect daily MinRHs of 15-20% across the lower deserts to 20-25% \nover higher terrain areas through Sunday before improving briefly \non Monday. Some occasional breeziness will again occur today \nacross the lower Colorado River Valley and the Arizona high \nterrain before winds turn light areawide this weekend. A weather \nsystem passing through the region early next week will bring \nlocally windy conditions and high terrain shower chances along\nwith much colder temperatures by midweek.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...None.\nCA...None.\n\n&&\n\n$$\n\nSHORT TERM...Lojero\nLONG TERM...Kuhlman \nAVIATION...Smith/Salerno \nFIRE WEATHER...Kuhlman/Lojero\n",
     "risk": "MEDIUM",
     "high_terms": [],
     "convective_terms": [
@@ -162,10 +126,15 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-18T19:36:58+00:00",
-    "prior_time_utc": "2026-12-18T19:06:58+00:00",
+    "latest_time_utc": "2026-12-18T22:46:56+00:00",
+    "prior_time_utc": "2026-12-18T22:16:56+00:00",
     "current": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "prior": {
@@ -193,16 +162,16 @@
       "strike_type": "between",
       "floor_strike": 69.0,
       "cap_strike": 70.0,
-      "yes_bid": 0.27,
-      "yes_ask": 0.28,
-      "last_price": 0.27,
-      "market_mid": 0.275,
+      "yes_bid": 0.8,
+      "yes_ask": 0.86,
+      "last_price": 0.8,
+      "market_mid": 0.8300000000000001,
       "close_time": "2026-12-19T06:59:00Z",
       "occurrence_datetime": "2026-12-19T15:00:00Z",
       "updated_time": "2026-12-17T15:00:01.212912Z",
-      "model_probability": 0.5849172286940528,
-      "edge_vs_ask": 0.3049172286940528,
-      "difference": 0.3099172286940528
+      "model_probability": 0.5295238095238095,
+      "edge_vs_ask": -0.3304761904761905,
+      "difference": -0.30047619047619056
     },
     {
       "ticker": "KXHIGHTPHX-26DEC18-B71.5",
@@ -212,35 +181,16 @@
       "strike_type": "between",
       "floor_strike": 71.0,
       "cap_strike": 72.0,
-      "yes_bid": 0.67,
-      "yes_ask": 0.7,
-      "last_price": 0.69,
-      "market_mid": 0.685,
+      "yes_bid": 0.17,
+      "yes_ask": 0.21,
+      "last_price": 0.1,
+      "market_mid": 0.19,
       "close_time": "2026-12-19T06:59:00Z",
       "occurrence_datetime": "2026-12-19T15:00:00Z",
       "updated_time": "2026-12-17T15:00:01.212912Z",
-      "model_probability": 0.27835683629675045,
-      "edge_vs_ask": -0.4216431637032495,
-      "difference": -0.4066431637032496
-    },
-    {
-      "ticker": "KXHIGHTPHX-26DEC18-T69",
-      "event_ticker": "KXHIGHTPHX-26DEC18",
-      "title": "Will the maximum temperature be <69\u00b0 on Dec 18, 2026?",
-      "subtitle": "68\u00b0 or below",
-      "strike_type": "less",
-      "floor_strike": null,
-      "cap_strike": 69.0,
-      "yes_bid": 0.0,
-      "yes_ask": 0.01,
-      "last_price": 0.01,
-      "market_mid": 0.005,
-      "close_time": "2026-12-19T06:59:00Z",
-      "occurrence_datetime": "2026-12-19T15:00:00Z",
-      "updated_time": "2026-12-17T15:00:01.212912Z",
-      "model_probability": 0.10361741263028816,
-      "edge_vs_ask": 0.09361741263028817,
-      "difference": 0.09861741263028816
+      "model_probability": 0.466031746031746,
+      "edge_vs_ask": 0.25603174603174605,
+      "difference": 0.276031746031746
     },
     {
       "ticker": "KXHIGHTPHX-26DEC18-B73.5",
@@ -250,16 +200,16 @@
       "strike_type": "between",
       "floor_strike": 73.0,
       "cap_strike": 74.0,
-      "yes_bid": 0.06,
-      "yes_ask": 0.07,
-      "last_price": 0.08,
-      "market_mid": 0.065,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
       "close_time": "2026-12-19T06:59:00Z",
       "occurrence_datetime": "2026-12-19T15:00:00Z",
       "updated_time": "2026-12-17T15:00:01.212912Z",
-      "model_probability": 0.03310852237890865,
-      "edge_vs_ask": -0.03689147762109136,
-      "difference": -0.03189147762109135
+      "model_probability": 0.0044444444444444444,
+      "edge_vs_ask": -0.005555555555555556,
+      "difference": -0.0005555555555555557
     },
     {
       "ticker": "KXHIGHTPHX-26DEC18-B75.5",
@@ -298,51 +248,64 @@
       "model_probability": 0,
       "edge_vs_ask": -0.01,
       "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC18-T69",
+      "event_ticker": "KXHIGHTPHX-26DEC18",
+      "title": "Will the maximum temperature be <69\u00b0 on Dec 18, 2026?",
+      "subtitle": "68\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 69.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-19T06:59:00Z",
+      "occurrence_datetime": "2026-12-19T15:00:00Z",
+      "updated_time": "2026-12-17T15:00:01.212912Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
     }
   ],
-  "model_method": "nws_anchored",
-  "model_bundle": "h12.joblib",
-  "observed_floor_f": 62.059999999999995,
-  "model_predicted_high_f": 70.0,
-  "model_correction_f": 0.0,
-  "likely_low_f": 68,
-  "likely_high_f": 72,
+  "model_method": "remaining_heating",
+  "model_bundle": "h16_remaining.joblib",
+  "observed_floor_f": 69.98,
+  "predicted_remaining_heating_f": 0.35113579339219103,
+  "pre_checkpoint_peak_f": 69.98,
+  "model_predicted_high_f": 70.33113579339219,
+  "model_correction_f": 0.33113579339219257,
+  "likely_low_f": 70,
+  "likely_high_f": 71,
   "confidence": "MEDIUM",
-  "model_mae_f": 0.9830123770840786,
+  "model_mae_f": 0.5813623956023528,
   "distribution": {
-    "62": 0.004291845493562232,
-    "63": 0.004291845493562232,
-    "64": 0.004291845493562232,
-    "65": 0.028816676885346414,
-    "66": 0.004291845493562232,
-    "67": 0.004291845493562232,
-    "68": 0.05334150827713059,
-    "69": 0.20049049662783572,
-    "70": 0.3844267320662171,
-    "71": 0.15144083384426732,
-    "72": 0.12691600245248313,
-    "73": 0.016554261189454324,
-    "74": 0.016554261189454324
+    "69": 0.08063492063492063,
+    "70": 0.4488888888888889,
+    "71": 0.3853968253968254,
+    "72": 0.08063492063492063,
+    "73": 0.0044444444444444444
   },
   "bucket_probability_total": 1.0,
   "largest_model_ask_gap": {
-    "ticker": "KXHIGHTPHX-26DEC18-B69.5",
+    "ticker": "KXHIGHTPHX-26DEC18-B71.5",
     "event_ticker": "KXHIGHTPHX-26DEC18",
-    "title": "Will the maximum temperature be 69-70\u00b0 on Dec 18, 2026?",
-    "subtitle": "69\u00b0 to 70\u00b0",
+    "title": "Will the maximum temperature be 71-72\u00b0 on Dec 18, 2026?",
+    "subtitle": "71\u00b0 to 72\u00b0",
     "strike_type": "between",
-    "floor_strike": 69.0,
-    "cap_strike": 70.0,
-    "yes_bid": 0.27,
-    "yes_ask": 0.28,
-    "last_price": 0.27,
-    "market_mid": 0.275,
+    "floor_strike": 71.0,
+    "cap_strike": 72.0,
+    "yes_bid": 0.17,
+    "yes_ask": 0.21,
+    "last_price": 0.1,
+    "market_mid": 0.19,
     "close_time": "2026-12-19T06:59:00Z",
     "occurrence_datetime": "2026-12-19T15:00:00Z",
     "updated_time": "2026-12-17T15:00:01.212912Z",
-    "model_probability": 0.5849172286940528,
-    "edge_vs_ask": 0.3049172286940528,
-    "difference": 0.3099172286940528
+    "model_probability": 0.466031746031746,
+    "edge_vs_ask": 0.25603174603174605,
+    "difference": 0.276031746031746
   },
   "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
@@ -353,17 +316,17 @@
     "mean_cloud_fraction_2h": 0.0,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263521920_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-18T19:20:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263521920_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-18T19:20:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263522230_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-18T22:30:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263522240_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-18T22:40:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-18T12:43:13.021538-07:00",
+    "collected_at_local": "2026-12-18T15:58:47.145039-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -403,7 +366,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 62.059999999999995
+    "observed_floor_f": 69.98
   },
   "wethr_observed_high": {
     "available": false,
@@ -412,9 +375,16 @@
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws"
   },
   "historical_analogs": {
-    "available": false
+    "available": true,
+    "count": 1,
+    "checkpoint_hour": 16,
+    "current_temp_f": 70.0,
+    "median_final_high_f": 89.0,
+    "range_80_low_f": 89.0,
+    "range_80_high_f": 89.0,
+    "median_heating_remaining_f": 20.0
   },
-  "next_update_local": "2026-12-18T12:50:00-07:00",
+  "next_update_local": "2026-12-18T16:05:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -591,6 +561,15 @@
       "latest_temp_f": 62.0,
       "six_hour_max_f": 59.0,
       "model_predicted_high_f": 70.0,
+      "nws_am_forecast_high_f": 70.0,
+      "weather_risk": "MEDIUM"
+    },
+    {
+      "checkpoint_hour": 16.0,
+      "latest_precise_temp_f": 69.98,
+      "latest_temp_f": 69.98,
+      "six_hour_max_f": 59.0,
+      "model_predicted_high_f": 70.33113579339219,
       "nws_am_forecast_high_f": 70.0,
       "weather_risk": "MEDIUM"
     }
