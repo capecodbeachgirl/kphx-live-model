@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at_local": "2026-12-22T13:41:39.836288-07:00",
+  "updated_at_local": "2026-12-22T13:50:04.685398-07:00",
   "latest_metar_time": "2026-12-22T12:51:00-07:00",
   "latest_temp_f": 60.0,
   "latest_precise_temp_f": 60.08,
@@ -189,16 +189,16 @@
       "strike_type": "between",
       "floor_strike": 60.0,
       "cap_strike": 61.0,
-      "yes_bid": 0.34,
-      "yes_ask": 0.47,
-      "last_price": 0.46,
-      "market_mid": 0.405,
+      "yes_bid": 0.37,
+      "yes_ask": 0.55,
+      "last_price": 0.53,
+      "market_mid": 0.46,
       "close_time": "2026-12-23T06:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
       "model_probability": 0.6969072164948453,
-      "edge_vs_ask": 0.22690721649484535,
-      "difference": 0.2919072164948453
+      "edge_vs_ask": 0.14690721649484528,
+      "difference": 0.2369072164948453
     },
     {
       "ticker": "KXHIGHTPHX-26DEC22-B62.5",
@@ -208,16 +208,16 @@
       "strike_type": "between",
       "floor_strike": 62.0,
       "cap_strike": 63.0,
-      "yes_bid": 0.51,
-      "yes_ask": 0.67,
-      "last_price": 0.6,
-      "market_mid": 0.5900000000000001,
+      "yes_bid": 0.49,
+      "yes_ask": 0.64,
+      "last_price": 0.58,
+      "market_mid": 0.565,
       "close_time": "2026-12-23T06:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
       "model_probability": 0.27079037800687283,
-      "edge_vs_ask": -0.3992096219931272,
-      "difference": -0.31920962199312725
+      "edge_vs_ask": -0.3692096219931272,
+      "difference": -0.2942096219931271
     },
     {
       "ticker": "KXHIGHTPHX-26DEC22-B64.5",
@@ -227,16 +227,16 @@
       "strike_type": "between",
       "floor_strike": 64.0,
       "cap_strike": 65.0,
-      "yes_bid": 0.01,
-      "yes_ask": 0.02,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
       "last_price": 0.01,
-      "market_mid": 0.015,
+      "market_mid": 0.005,
       "close_time": "2026-12-23T06:59:00Z",
       "occurrence_datetime": "2026-12-23T15:00:00Z",
       "updated_time": "2026-12-21T15:00:01.692182Z",
       "model_probability": 0.03230240549828179,
-      "edge_vs_ask": 0.01230240549828179,
-      "difference": 0.01730240549828179
+      "edge_vs_ask": 0.022302405498281788,
+      "difference": 0.02730240549828179
     },
     {
       "ticker": "KXHIGHTPHX-26DEC22-B66.5",
@@ -321,16 +321,16 @@
     "strike_type": "between",
     "floor_strike": 60.0,
     "cap_strike": 61.0,
-    "yes_bid": 0.34,
-    "yes_ask": 0.47,
-    "last_price": 0.46,
-    "market_mid": 0.405,
+    "yes_bid": 0.37,
+    "yes_ask": 0.55,
+    "last_price": 0.53,
+    "market_mid": 0.46,
     "close_time": "2026-12-23T06:59:00Z",
     "occurrence_datetime": "2026-12-23T15:00:00Z",
     "updated_time": "2026-12-21T15:00:01.692182Z",
     "model_probability": 0.6969072164948453,
-    "edge_vs_ask": 0.22690721649484535,
-    "difference": 0.2919072164948453
+    "edge_vs_ask": 0.14690721649484528,
+    "difference": 0.2369072164948453
   },
   "research_status": "WEATHER RISK \u2014 WAIT",
   "satellite": {
@@ -343,15 +343,15 @@
     "latest_cloud_fraction_below_20000": 0.25,
     "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263562020_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
     "geocolor_time_utc": "2026-12-22T20:20:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263562020_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-22T20:20:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263562030_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-22T20:30:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-22T13:40:32.930297-07:00",
+    "collected_at_local": "2026-12-22T13:49:08.500527-07:00",
     "models": {
       "HRRR": {
         "available": false,
