@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updated_at_local": "2026-12-23T13:27:02.456091-07:00",
+  "updated_at_local": "2026-12-23T13:41:56.495427-07:00",
   "latest_metar_time": "2026-12-23T12:51:00-07:00",
   "latest_temp_f": 51.0,
   "latest_precise_temp_f": 51.08,
@@ -148,8 +148,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-23T20:06:59+00:00",
-    "prior_time_utc": "2026-12-23T19:36:59+00:00",
+    "latest_time_utc": "2026-12-23T20:26:59+00:00",
+    "prior_time_utc": "2026-12-23T19:56:59+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -184,16 +184,16 @@
       "strike_type": "between",
       "floor_strike": 54.0,
       "cap_strike": 55.0,
-      "yes_bid": 0.7,
-      "yes_ask": 0.87,
-      "last_price": 0.79,
-      "market_mid": 0.7849999999999999,
+      "yes_bid": 0.58,
+      "yes_ask": 0.81,
+      "last_price": 0.61,
+      "market_mid": 0.6950000000000001,
       "close_time": "2026-12-24T06:59:00Z",
       "occurrence_datetime": "2026-12-24T15:00:00Z",
       "updated_time": "2026-12-22T15:00:01.421377Z",
       "model_probability": 0.6516709511568124,
-      "edge_vs_ask": -0.2183290488431876,
-      "difference": -0.13332904884318753
+      "edge_vs_ask": -0.15832904884318766,
+      "difference": -0.04332904884318767
     },
     {
       "ticker": "KXHIGHTPHX-26DEC23-B56.5",
@@ -222,16 +222,16 @@
       "strike_type": "less",
       "floor_strike": null,
       "cap_strike": 54.0,
-      "yes_bid": 0.1,
-      "yes_ask": 0.22,
-      "last_price": 0.16,
-      "market_mid": 0.16,
+      "yes_bid": 0.16,
+      "yes_ask": 0.33,
+      "last_price": 0.32,
+      "market_mid": 0.245,
       "close_time": "2026-12-24T06:59:00Z",
       "occurrence_datetime": "2026-12-24T15:00:00Z",
       "updated_time": "2026-12-22T15:00:01.421377Z",
       "model_probability": 0.07776349614395887,
-      "edge_vs_ask": -0.14223650385604114,
-      "difference": -0.08223650385604113
+      "edge_vs_ask": -0.2522365038560411,
+      "difference": -0.1672365038560411
     },
     {
       "ticker": "KXHIGHTPHX-26DEC23-B58.5",
@@ -339,47 +339,49 @@
     "mean_cloud_fraction_2h": 0.0,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263572000_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-23T20:00:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263572000_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-23T20:00:00+00:00",
-    "errors": [],
+    "geocolor_image_url": null,
+    "geocolor_time_utc": null,
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263572010_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-23T20:10:00+00:00",
+    "errors": [
+      "GeoColor: 504 Server Error: Gateway Timeout for url: https://www.star.nesdis.noaa.gov/goes/wfo.php?wfo=psr"
+    ],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-23T13:26:44.888305-07:00",
+    "collected_at_local": "2026-12-23T13:37:53.296137-07:00",
     "models": {
       "HRRR": {
         "available": false,
         "model": "HRRR",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=HRRR&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=HRRR&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df790690>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       },
       "HRRR-EXT": {
         "available": false,
         "model": "HRRR-EXT",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=HRRR-EXT&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=HRRR-EXT&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df791590>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       },
       "NBM": {
         "available": false,
         "model": "NBM",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=NBM&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=NBM&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df7902d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       },
       "RAP": {
         "available": false,
         "model": "RAP",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=RAP&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=RAP&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df7916d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       },
       "GFS-MOS": {
         "available": false,
         "model": "GFS-MOS",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=GFS-MOS&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=GFS-MOS&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df791450>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       },
       "LAV-MOS": {
         "available": false,
         "model": "LAV-MOS",
-        "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/forecasts.php?location_name=KPHX&model=LAV-MOS&run=latest"
+        "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/forecasts.php?location_name=KPHX&model=LAV-MOS&run=latest (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df7920d0>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
       }
     },
     "consensus": {
@@ -395,12 +397,12 @@
     "available": false,
     "wethr_high_f": null,
     "omo_informed": false,
-    "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws"
+    "error": "HTTPSConnectionPool(host='wethr.net', port=443): Max retries exceeded with url: /api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws (Caused by ConnectTimeoutError(<HTTPSConnection(host='wethr.net', port=443) at 0x7f39df791310>, 'Connection to wethr.net timed out. (connect timeout=30)'))"
   },
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-23T13:35:00-07:00",
+  "next_update_local": "2026-12-23T13:50:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
