@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_local": "2026-12-24T13:28:06.663174-07:00",
+  "updated_at_local": "2026-12-24T13:36:58.690328-07:00",
   "latest_metar_time": "2026-12-24T12:51:00-07:00",
   "latest_temp_f": 53.0,
   "latest_precise_temp_f": 53.06,
@@ -148,8 +148,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-24T20:14:58+00:00",
-    "prior_time_utc": "2026-12-24T19:44:58+00:00",
+    "latest_time_utc": "2026-12-24T20:27:46+00:00",
+    "prior_time_utc": "2026-12-24T19:57:46+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -184,16 +184,16 @@
       "strike_type": "between",
       "floor_strike": 55.0,
       "cap_strike": 56.0,
-      "yes_bid": 0.26,
-      "yes_ask": 0.45,
+      "yes_bid": 0.35,
+      "yes_ask": 0.52,
       "last_price": 0.5,
-      "market_mid": 0.355,
+      "market_mid": 0.435,
       "close_time": "2026-12-25T06:59:00Z",
       "occurrence_datetime": "2026-12-25T15:00:00Z",
       "updated_time": "2026-12-23T15:00:01.420866Z",
       "model_probability": 0.6417043253712073,
-      "edge_vs_ask": 0.19170432537120724,
-      "difference": 0.28670432537120727
+      "edge_vs_ask": 0.12170432537120723,
+      "difference": 0.20670432537120725
     },
     {
       "ticker": "KXHIGHTPHX-26DEC24-B57.5",
@@ -203,16 +203,16 @@
       "strike_type": "between",
       "floor_strike": 57.0,
       "cap_strike": 58.0,
-      "yes_bid": 0.52,
-      "yes_ask": 0.73,
-      "last_price": 0.52,
-      "market_mid": 0.625,
+      "yes_bid": 0.47,
+      "yes_ask": 0.56,
+      "last_price": 0.56,
+      "market_mid": 0.515,
       "close_time": "2026-12-25T06:59:00Z",
       "occurrence_datetime": "2026-12-25T15:00:00Z",
       "updated_time": "2026-12-23T15:00:01.420866Z",
       "model_probability": 0.2801807617817947,
-      "edge_vs_ask": -0.4498192382182053,
-      "difference": -0.3448192382182053
+      "edge_vs_ask": -0.27981923821820537,
+      "difference": -0.23481923821820533
     },
     {
       "ticker": "KXHIGHTPHX-26DEC24-T55",
@@ -242,15 +242,15 @@
       "floor_strike": 59.0,
       "cap_strike": 60.0,
       "yes_bid": 0.0,
-      "yes_ask": 0.01,
+      "yes_ask": 0.02,
       "last_price": 0.01,
-      "market_mid": 0.005,
+      "market_mid": 0.01,
       "close_time": "2026-12-25T06:59:00Z",
       "occurrence_datetime": "2026-12-25T15:00:00Z",
       "updated_time": "2026-12-23T15:00:01.420866Z",
       "model_probability": 0.030342156229825695,
-      "edge_vs_ask": 0.020342156229825693,
-      "difference": 0.025342156229825694
+      "edge_vs_ask": 0.010342156229825695,
+      "difference": 0.020342156229825693
     },
     {
       "ticker": "KXHIGHTPHX-26DEC24-B61.5",
@@ -318,16 +318,16 @@
     "strike_type": "between",
     "floor_strike": 55.0,
     "cap_strike": 56.0,
-    "yes_bid": 0.26,
-    "yes_ask": 0.45,
+    "yes_bid": 0.35,
+    "yes_ask": 0.52,
     "last_price": 0.5,
-    "market_mid": 0.355,
+    "market_mid": 0.435,
     "close_time": "2026-12-25T06:59:00Z",
     "occurrence_datetime": "2026-12-25T15:00:00Z",
     "updated_time": "2026-12-23T15:00:01.420866Z",
     "model_probability": 0.6417043253712073,
-    "edge_vs_ask": 0.19170432537120724,
-    "difference": 0.28670432537120727
+    "edge_vs_ask": 0.12170432537120723,
+    "difference": 0.20670432537120725
   },
   "research_status": "LARGE MODEL/MARKET GAP",
   "satellite": {
@@ -348,7 +348,7 @@
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-24T13:27:31.132513-07:00",
+    "collected_at_local": "2026-12-24T13:36:32.737137-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -399,7 +399,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-24T13:35:00-07:00",
+  "next_update_local": "2026-12-24T13:50:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
