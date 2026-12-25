@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at_local": "2026-12-24T17:31:04.216308-07:00",
+  "updated_at_local": "2026-12-24T17:46:49.940105-07:00",
   "latest_metar_time": "2026-12-24T16:51:00-07:00",
   "latest_temp_f": 56.0,
   "latest_precise_temp_f": 55.94,
@@ -100,8 +100,8 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-25T00:12:59+00:00",
-    "prior_time_utc": "2026-12-24T23:42:59+00:00",
+    "latest_time_utc": "2026-12-25T00:34:54+00:00",
+    "prior_time_utc": "2026-12-25T00:04:54+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -289,17 +289,17 @@
     "mean_cloud_fraction_2h": 0.25,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263590010_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-25T00:10:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263590010_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-25T00:10:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263590020_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-25T00:20:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263590030_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-25T00:30:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-24T17:30:55.720945-07:00",
+    "collected_at_local": "2026-12-24T17:46:25.841151-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -350,7 +350,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2026-12-24T17:35:00-07:00",
+  "next_update_local": "2026-12-24T17:50:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
