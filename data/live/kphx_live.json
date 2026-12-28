@@ -1,25 +1,26 @@
 {
   "date": "2026-12-28",
-  "updated_at_local": "2026-12-28T04:09:36.918708-07:00",
-  "latest_metar_time": "2026-12-28T03:51:00-07:00",
-  "latest_temp_f": 47.0,
-  "latest_precise_temp_f": 46.94,
-  "latest_dewpoint_f": 24.0,
-  "raw_metar_peak_f": 50.0,
-  "precise_metar_peak_f": 50.0,
-  "six_hour_max_f": null,
-  "six_hour_max_report_time": null,
+  "updated_at_local": "2026-12-28T15:17:50.481673-07:00",
+  "latest_metar_time": "2026-12-28T14:51:00-07:00",
+  "latest_temp_f": 72.0,
+  "latest_precise_temp_f": 71.96,
+  "latest_dewpoint_f": 12.0,
+  "raw_metar_peak_f": 73.0,
+  "precise_metar_peak_f": 73.04,
+  "six_hour_max_f": 63,
+  "six_hour_max_report_time": "2026-12-28T10:51:00-07:00",
   "nws_am_forecast_high_f": 73.0,
   "nws_am_issued_at": "2026-12-28T04:01:00-07:00",
-  "checkpoint_hour": null,
+  "checkpoint_hour": 15,
   "weather_risk": "MEDIUM",
   "weather_reasons": [
-    "NWS sky cover forecast reaches 79%",
+    "Heavy recent cloud cover",
+    "NWS sky cover forecast reaches 88%",
     "Phoenix NWS discussion contains a convective/monsoon signal"
   ],
   "weather_risk_components": {
-    "observed_risk": "LOW",
-    "forecast_risk": "LOW",
+    "observed_risk": "MEDIUM",
+    "forecast_risk": "MEDIUM",
     "afd_risk": "MEDIUM",
     "radar_risk": "LOW"
   },
@@ -27,108 +28,20 @@
     "available": true,
     "hours": [
       {
-        "time": "2026-12-28T04:00:00-07:00",
-        "temp_f": 43.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Clear",
-        "wind_speed": "10 mph",
-        "wind_direction": "NE"
-      },
-      {
-        "time": "2026-12-28T05:00:00-07:00",
-        "temp_f": 42.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Clear",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T06:00:00-07:00",
-        "temp_f": 42.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T07:00:00-07:00",
-        "temp_f": 41.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T08:00:00-07:00",
-        "temp_f": 42.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T09:00:00-07:00",
-        "temp_f": 49.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T10:00:00-07:00",
-        "temp_f": 55.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T11:00:00-07:00",
-        "temp_f": 60.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T12:00:00-07:00",
-        "temp_f": 65.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Partly Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T13:00:00-07:00",
-        "temp_f": 70.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Cloudy",
-        "wind_speed": "15 mph",
-        "wind_direction": "E"
-      },
-      {
-        "time": "2026-12-28T14:00:00-07:00",
-        "temp_f": 71.0,
+        "time": "2026-12-28T15:00:00-07:00",
+        "temp_f": 73.0,
         "pop_pct": 0.0,
         "short_forecast": "Mostly Cloudy",
         "wind_speed": "15 mph",
         "wind_direction": "ESE"
       },
       {
-        "time": "2026-12-28T15:00:00-07:00",
-        "temp_f": 72.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Mostly Cloudy",
-        "wind_speed": "15 mph",
-        "wind_direction": "E"
-      },
-      {
         "time": "2026-12-28T16:00:00-07:00",
         "temp_f": 73.0,
         "pop_pct": 0.0,
-        "short_forecast": "Partly Sunny",
+        "short_forecast": "Mostly Cloudy",
         "wind_speed": "15 mph",
-        "wind_direction": "E"
+        "wind_direction": "ESE"
       },
       {
         "time": "2026-12-28T17:00:00-07:00",
@@ -150,7 +63,7 @@
         "time": "2026-12-28T19:00:00-07:00",
         "temp_f": 65.0,
         "pop_pct": 0.0,
-        "short_forecast": "Mostly Cloudy",
+        "short_forecast": "Cloudy",
         "wind_speed": "15 mph",
         "wind_direction": "E"
       },
@@ -167,71 +80,27 @@
     "thunder_possible": false,
     "rain_possible": false,
     "summary": "No meaningful rain/thunder signal in the remaining NWS hourly forecast",
-    "max_sky_cover_pct": 79.0,
+    "max_sky_cover_pct": 88.0,
     "sky_hours": [
       {
-        "time": "2026-12-28T04:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-28T05:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-28T06:00:00-07:00",
-        "sky_cover_pct": 1.0
-      },
-      {
-        "time": "2026-12-28T07:00:00-07:00",
-        "sky_cover_pct": 2.0
-      },
-      {
-        "time": "2026-12-28T08:00:00-07:00",
-        "sky_cover_pct": 3.0
-      },
-      {
-        "time": "2026-12-28T09:00:00-07:00",
-        "sky_cover_pct": 2.0
-      },
-      {
-        "time": "2026-12-28T10:00:00-07:00",
-        "sky_cover_pct": 17.0
-      },
-      {
-        "time": "2026-12-28T11:00:00-07:00",
-        "sky_cover_pct": 22.0
-      },
-      {
-        "time": "2026-12-28T12:00:00-07:00",
-        "sky_cover_pct": 53.0
-      },
-      {
-        "time": "2026-12-28T13:00:00-07:00",
-        "sky_cover_pct": 73.0
-      },
-      {
-        "time": "2026-12-28T14:00:00-07:00",
+        "time": "2026-12-28T15:00:00-07:00",
         "sky_cover_pct": 76.0
       },
       {
-        "time": "2026-12-28T15:00:00-07:00",
+        "time": "2026-12-28T16:00:00-07:00",
         "sky_cover_pct": 71.0
       },
       {
-        "time": "2026-12-28T16:00:00-07:00",
-        "sky_cover_pct": 57.0
-      },
-      {
         "time": "2026-12-28T17:00:00-07:00",
-        "sky_cover_pct": 79.0
+        "sky_cover_pct": 73.0
       },
       {
         "time": "2026-12-28T18:00:00-07:00",
-        "sky_cover_pct": 79.0
+        "sky_cover_pct": 86.0
       },
       {
         "time": "2026-12-28T19:00:00-07:00",
-        "sky_cover_pct": 73.0
+        "sky_cover_pct": 88.0
       },
       {
         "time": "2026-12-28T20:00:00-07:00",
@@ -245,9 +114,9 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2026-12-28T05:15:00+00:00",
-    "product_id": "bb9e6413-e3e7-4ece-9a0b-65bc284512ea",
-    "text": "\n000\nFXUS65 KPSR 280515\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n1015 PM MST Sun Dec 27 2026\n\n.UPDATE...\nUpdated Aviation\n\n&&\n\n.KEY MESSAGES...\n\n- Temperatures will fluctuate, but remain in a slightly above normal \ncategory through the first half of the week as a series of dry \nweather systems pass north of the region.\n\n- Mostly dry conditions with occasional late morning and early \nafternoon breeziness can be expected through the middle of the week.\n\n- A potent Pacific weather system will impact the region late this \nweek into New Year's Weekend, resulting in widespread gusty winds \nand a good chance of widespread rainfall, especially over portions \nof south-central Arizona. \n\n&&\n\n.SHORT TERM /TODAY THROUGH TUESDAY/... \nMid-level WV imagery and RAP40 500 MB height analysis both show weak \ntroughing now over the Intermountain West with ridging building \nbehind in the Pacific NW. Within this trough a shortwave will pass \nthrough the Great Basin and Desert SW region. This will lead to \nbreezy conditions along the Colorado River Valley as an associated \ncold front passes with the shortwave's passage. Outside of the \nbreezy conditions this afternoon, not much will change for much of \nthe lower deserts, with clear skies and afternoon high temperatures \nexpected to remain in the upper 60s with localized areas in the low \n70s. \n\nStarting early tomorrow morning upper level ridging will quickly \nfill in behind the short wave as it passes. Ensembles forecast H5 \nheights peaking between 576-579 dam. As this pressure builds a \nregional pressure gradient will develop through the first half of \nthe day resulting in elevated easterly winds across portions of \nsouth- central and southeast AZ. Areas in the eastern higher terrain \ncan expect the strongest gusts, between 20-35 mph where SC AZ lower \ndeserts can expect gusts between 15-25 mph. This high pressure will \nalso lead to afternoon highs in SC AZ in the low to mid 70s, or \nabout 9 degrees above normal. Meanwhile in SE CA temperatures will \nremain right around normal in the upper 60s. \n\nMonday's high pressure will quickly be displaced by another series \nof shortwave troughs starting Tuesday. This first troughing feature \nwill be dive south enough to begin transporting decent moisture into \nthe region. PWATs Tuesday will  climb between 0.5\"-0.75\" with a \nmajority of the moisture remaining in the upper atmosphere. However, \nenough lower level moisture will increase sfc dew points rebounding \nbetween 30F-40F, helping bring milder and more near normal overnight \ntemperatures to the area. With these incoming systems, heights aloft \nwill decrease, resulting in afternoon temperatures trending back to \nnear normal as well. \n\n&&\n\n.LONG TERM /WEDNESDAY THROUGH SUNDAY/... \nA significant pattern change is still on track for the second half \nof this week and heading into the New Year. Both Wednesday and \nThursday currently look to be dry and mild across the Desert \nSouthwest with temperatures hovering a few degrees above normal, \nhowever this will not be the case along the West Coast. An \nunseasonably strong AR will take shape mid- week, raking the \ncoastline of CA and gradually progressing southward with time. \nAccording to the latest NAEFS run, mean IVT values will reach peak \nstrength over central CA at around 400-500 kg/(ms) late Wednesday \ninto Thursday which is near the 99th percentile of climatology for \nlate December. This significant plume of moisture will result in \nsoaking rainfall along the West Coast along with feet of snow likely \nin the Sierra Mtns. \n\nMeanwhile, a strengthening polar jet will carve out a deep trough of \nlow pressure over the E Pacific on Friday which will cause winds \naloft to shift from westerly to southwesterly over the Desert \nSouthwest. The initial impacts from this system will begin to be \nfelt across the lower deserts on Friday as a strengthening 700-500 \nmb jet overspreads the region. Wind gusts in excess of 30 mph will \nbecome common throughout the day, especially along and just east of \nthe Lower Colorado River Valley where gusts could reach 40-45 mph. \nAs the trough of low pressure begins to move onshore, deep \nsubtropical moisture will eventually arrive late Friday into early \nSaturday ahead of an advancing cold front. \n\nLatest global models show the timing of the cold front reaching \nsouth-central AZ late mainly during the overnight period which \ncoincides with the highest NBM PoPs now up to 80%. This is a rare \ninstance where all members of the EPS, GEFS, and CMC are showing \nmeasurable rainfall for KPHX which lends to a high confidence \nforecast in rain occurring. However, there is still a large variance \nin storm total QPF within the interquartile range with outcomes at \nKPHX ranging from little more than a few hundredths of an inch to \nupwards of 3.00\" at the 5th and 95th percentiles, respectively. \nTherefore forecast confidence in overall QPF totals remains low. \nLatest WPC QPF still indicates that the highest totals exceeding \n1.50\" will be along the foothills and high terrain areas N-E of \nPhoenix. \n\nAfter the trough axis passes through the region on Saturday, \ntemperatures will cool back below normal with lower desert highs \nfalling into the upper 50s and lower 60s. A few light wrap-around \nshowers could linger over the high terrain areas of E Arizona into \nSaturday evening, however a majority of the rainfall should come to \nan end by the early afternoon. Snow levels during this event should \nremain relatively high above 6500 ft initially, before falling to \naround 5500 ft on Saturday. Therefore, it is unlikely we will see an \naccumulating snowfall in our forecast area besides at the highest \npeaks of S Gila County early Saturday morning. After the storm \nsystem exits into the Central Plains on Sunday, our area will dry \nout but remain relatively cool with highs in the 50s and 60s and \nlows in the mid to upper 30s with a few locations falling below \nfreezing. \n\n&&\n\n.AVIATION...Updated at 0515Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nPeriods of gusty east winds Monday will be the main weather issue \nunder increasing high cirrus decks. Confidence is good that east \nwinds will remain in place through the entire TAF period without the \ntypical afternoon west shift. A strengthening LLJ around 30kt will \ndevelop in a 2-4kft AGL level late tonight creating a minor LLWS \nprofile Monday morning, albeit still below TAF criteria. A few gusts \n15-25kt will materialize late Monday morning/early afternoon after \nmechanical mixing taps the higher momentum airmass aloft before \nrelaxing close to sunset. \n\n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nNo significant weather issues will exist through Monday night under \nincreasing high cirrus decks. Confidence is good that wind \ndirections at KIPL will remain westerly with speeds under 10kt, \nwhile a stronger north winds occasionally near 15kt affect KBLH. \nPeriods of variability will be common during the daylight hours.  \n\n&&\n\n.FIRE WEATHER... \nTemperatures will remain near to slightly above normal through the \nfirst half of the week. Very dry conditions with afternoon minimum \nhumidities bottoming out between 10-25% areawide will continue \nthrough Monday, following fair to good overnight recovery, generally \nbetween 30-60%. Light winds can be expected across much of the \nregion today with the exception of the Lower CO River Valley where \nnortherly gusts up to 25 mph will be possible this afternoon. Winds \nwill become elevated around 10-15 mph out of the E-SE on Monday with \ngust up to 20-35 mph possible over the high terrain areas of the \neastern districts. The combination of low RH and gusty winds across \nportions of the eastern districts will lead to elevated fire weather \nconditions on Monday, however, fuels are not expected to be \nsufficiently cured or supportive of extreme fire behavior. \n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...None.\nCA...None.\n\n&&\n\n$$\n\nSHORT TERM...Ryan\nLONG TERM...Salerno \nAVIATION...18\nFIRE WEATHER...Whittock/Salerno/Ryan\n",
+    "issued_at": "2026-12-28T21:00:00+00:00",
+    "product_id": "195658d4-5600-447f-a4f0-7172da75f171",
+    "text": "\n000\nFXUS65 KPSR 282100\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n200 PM MST Mon Dec 28 2026\n\n.KEY MESSAGES...\n\n- A series of dry weather systems will pass through the region\n  during the first half of this week, resulting in occasional \n  breezy conditions.\n\n- Temperatures will fluctuate, but remain in a slightly above\n  normal category throughout the workweek.\n\n- A potent Pacific weather system will begin to impact the region\n  on New Year's Day and into New Year's weekend, resulting in\n  breezy to windy conditions, widespread rainfall, and cooler\n  temperatures. \n\n&&\n\n.SHORT TERM /TODAY THROUGH TUESDAY/... \nLatest mid-lvl WV imagery and RAP40 500 mb analysis show the weak \nupper-level ridging now over the eastern portion of the state with \nthe trough of low pressure continuing to deepen over the E Pacific. \nWith most of SC AZ remaining under the influence of that high \npressure, afternoon temperatures are expected to climb into the low \nto mid 70s. Meanwhile, the approaching low pressure in the E Pacific \nwill dampen heights aloft to maintain near normal (upper 60s) \nafternoon highs across much of SE CA and the Yuma area. \nAdditionally, a cold front will progresses through the Southern \nPlains today, which will develop a modest sfc high east of the \nRockies. This cold front will induce a strong E-W pressure gradient \nover the high terrain of E and SE AZ causing low-lvl winds to \nincrease, especially around 850 mb where speeds should reach 20-30 \nkts. By this afternoon and early evening these stronger winds above \nwill mix down leading to some breezy conditions with gusts between \n20-30 mph likely across SC AZ. Locally higher gusts up to 35 mph \nwill be possible over the higher terrain areas of S Gila County, \nespecially at ridgetop level. Although an easterly wind direction is \nnot conducive for blowing dust at the sfc, there may still be lofted \ndust the gets brought into the region from sources farther east. By \ntonight the low pressure system will continue to push eastwards onto \nthe West Coast. As this low approaches, for us here in the Desert SW \na noticeable increase in cloud cover will occur, which will help with \ninsolation and keep overnight low temperatures a bit warmer than \nprevious nights, in the mid to upper 40s. \n\nBy Tuesday the region will be under the influence of general \ntroughing as a shortwave moves through ahead of the main low \npressure system that will effect the region later in the week. This \nshortwave system wont bring any form of precipitation, however as is \nsweeps through the Desert SW and lifts towards the Four Corners area \nit will bring breezy conditions to the AZ high terrain Tuesday \nmorning. Otherwise, temperatures will rebound back towards normal \nwith highs mainly in the upper 60s in the lower deserts and in the \nlow to mid 50s in the higher terrain. \n\n&&\n\n.LONG TERM /WEDNESDAY THROUGH MONDAY/... \nAn unseasonably strong atmospheric river will take shape mid-\nweek, raking the coastline of CA and gradually progressing swd \nwith time. The latest NAEFS ensemble still shows mean IVT values \nreaching peak strength over central CA at around 400-500 kg/(ms) \nlate Wednesday into Thursday which is near the 99th percentile of \nclimatology for late December. This significant plume of moisture \nwill bring soaking rainfall and flash flooding to coastal areas of\nCA along with feet of snow likely in the Sierra Mtns. As this is \noccurring along the West Coast, the 500 mb pattern will remain \nquasi-zonal over the Desert Southwest through mid-week with dry \nand tranquil weather anticipated across our forecast area. An \nincreasing subtropical jet north and west of the region will \nresult in occasional breeziness, mainly across the western lower \ndeserts and AZ high terrain Wednesday and Thursday. Increasing \nPacific moisture aloft will also bring abundant high clouds \nthrough the region during the second half of this week. Despite \nthe increase in cloud cover, temperatures are forecast to rise \nincrementally Wednesday through Friday as the 500 mb pattern \nbecomes more amplified, ahead of a deepening trough of low \npressure over the E Pacific.\n\nDeterministic guidance and ensemble members are still in good \nagreement that a potent trough of low pressure will develop over \nthe West Coast by New Year's Day which will induce a strong \nregional pressure gradient in response to hght falls over SoCal. \nThe wind field will be particularly impressive ahead of this \nsystem with 850 mb winds increasing to 40+ kts across SE CA and SW\nAZ by Friday afternoon. This will result strong southerly winds \nwith gusts reaching 40-50 mph at times which could result in \nchannels of blowing dust and cause travel impacts along the I-10 \nand I-8 corridors. As the trough of low pressure begins to move \nonshore, deep subtropical moisture will eventually arrive into our\nregion from W to E late Friday into early Saturday ahead of an \nadvancing cold front. This will be the main time period where the \nheaviest rain will be possible. NBM PoPs are now up to 95-98% \nFriday night along and E of the Colorado River Valley which \npresents a high confidence forecast in a widespread rain event. \nDespite a high probability of precipitation, there is still a \nlarge variance in storm total QPF within the interquartile range \nwith overall totals for the lower deserts ranging from little more\nthan a few hundredths of an inch to upwards of 1.00\"+. Therefore \nforecast confidence in overall QPF totals remains low. Latest WPC \nQPF indicates that generally the highest totals will reside over \nthe foothills and high terrain areas N and E of Phoenix where \nwhere 1.00-2.00\" will be possible. \n\nAfter the trough axis passes through the region on Saturday, \nnegative hght anomalies will cause temperatures to cool back below \nnormal with lower desert highs falling into the upper 50s and lower \n60s. Light wrap-around showers could linger over the high terrain \nareas of east of Phoenix on Saturday. Snow levels will fall to \naround 5500 ft early Saturday morning which will present an \nopportunity for rain to transition to light snow across S Gila \nCounty. Overall not much in the way of accumulating snowfall is \nanticipated with maybe a dusting possible at the highest peaks. \nAfter the storm system exits into the Central Plains Saturday night \nand skies clear out, there may be patchy fog that develops in low \nlying areas on Sunday morning. The region will continue to dry out \nbut remain relatively cool with highs in the 50s and 60s and lows in \nthe mid to upper 30s with a few locations falling near freezing \nSunday and Monday. \n\n&&\n\n.AVIATION...Updated at 1750Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nPeriods of gusty east winds will be the main weather issue today\nunder increasing high cirrus decks. Confidence is good that east\nwinds will remain in place through the entire TAF period without\nthe typical afternoon west shift. Wind gusts between 15-25 kt are\nexpected throughout the afternoon, relaxing around 00Z. An\neasterly LLJ has begun to develop in a 2K-5K ft AGL level and is\nexpected to peak around 30-35 kts, creating a minor LLWS profile\nthat will persist through 18Z. However, the magnitude of LLWS\nshould remain below TAF criteria. The typical westerly diurnal shift\nwill return tomorrow afternoon.\n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nNo aviation weather concerns will exist through the next 24 hours\nunder increasing high cirrus decks. Winds will oscillate between\nW/SW and N/NE at both terminals, with speeds mostly AOB 6 kts\nthrough at least early this evening. A few extended periods of\nvariability are likely. Tonight, westerly winds are expected to\nincrease at KIPL (7-10 kts sustained), with occasional higher\ngusts to around 20 kts possible. By Tuesday morning, FEW-SCT low \nclouds will move over KIPL, with bases as low as 5K ft possible.\n\n&&\n\n.FIRE WEATHER... \nTemperatures will fluctuate from near to slightly above normal\nthroughout this week. Dry conditions with afternoon minimum \nhumidities bottoming out between 10-25% areawide will continue \nthis afternoon, followed by fair to good overnight recovery, \ngenerally between 30-60%. Low level moisture will steadily \nincrease through the middle of the week with min RHs rising above \n25% starting Tuesday. Easterly winds will become elevated over the\neastern districts this afternoon with speeds reaching 10-15 mph \nand gust up to 20-35 mph possible, especially over the high \nterrain areas of the eastern districts. This will lead to a brief \nperiod of elevated fire weather this afternoon. Otherwise, winds \nwill remain generally less than 15 mph through mid-week before \nincreasing again Thursday and Friday ahead of an approaching \nweather system where wetting rains is expected heading into the\nweekend.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...None.\nCA...None.\n&&\n\n$$\n\nSHORT TERM...Ryan/Salerno\nLONG TERM...Salerno \nAVIATION...Gibbons/Whittock \nFIRE WEATHER...Ryan/Salerno\n",
     "risk": "MEDIUM",
     "high_terms": [],
     "convective_terms": [
@@ -255,13 +124,13 @@
       "shower"
     ],
     "negative_signals": 0,
-    "snippet": "A few light wrap-around showers could linger over the high terrain areas of E Arizona into Saturday evening, however a majority of the rainfall should come to an end by the early afternoon.",
+    "snippet": "Light wrap-around showers could linger over the high terrain areas of east of Phoenix on Saturday.",
     "source": "NWS Phoenix Area Forecast Discussion"
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-28T10:50:58+00:00",
-    "prior_time_utc": "2026-12-28T10:20:58+00:00",
+    "latest_time_utc": "2026-12-28T21:48:58+00:00",
+    "prior_time_utc": "2026-12-28T21:18:58+00:00",
     "current": {
       "echo_fraction_by_radius": {
         "0": 0.0,
@@ -286,27 +155,178 @@
     "image_url": "https://mapservices.weather.noaa.gov/eventdriven/rest/services/radar/radar_base_reflectivity_time/ImageServer/exportImage?bbox=-112.7035%2C32.7278%2C-111.3035%2C34.1278&bboxSR=4326&imageSR=4326&size=720%2C520&format=png32&transparent=true&f=image",
     "source": "NWS MRMS base reflectivity image service"
   },
-  "model_available": false,
-  "markets": [],
+  "model_available": true,
+  "markets": [
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be 72-73\u00b0 on Dec 28, 2026?",
+      "subtitle": "72\u00b0 to 73\u00b0",
+      "strike_type": "between",
+      "floor_strike": 72.0,
+      "cap_strike": 73.0,
+      "yes_bid": 0.25,
+      "yes_ask": 0.32,
+      "last_price": 0.25,
+      "market_mid": 0.28500000000000003,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0.5344551282051282,
+      "edge_vs_ask": 0.2144551282051282,
+      "difference": 0.24945512820512816
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-B74.5",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be 74-75\u00b0 on Dec 28, 2026?",
+      "subtitle": "74\u00b0 to 75\u00b0",
+      "strike_type": "between",
+      "floor_strike": 74.0,
+      "cap_strike": 75.0,
+      "yes_bid": 0.68,
+      "yes_ask": 0.74,
+      "last_price": 0.68,
+      "market_mid": 0.71,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0.4439102564102564,
+      "edge_vs_ask": -0.2960897435897436,
+      "difference": -0.2660897435897436
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-B76.5",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be 76-77\u00b0 on Dec 28, 2026?",
+      "subtitle": "76\u00b0 to 77\u00b0",
+      "strike_type": "between",
+      "floor_strike": 76.0,
+      "cap_strike": 77.0,
+      "yes_bid": 0.01,
+      "yes_ask": 0.02,
+      "last_price": 0.01,
+      "market_mid": 0.015,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0.021634615384615384,
+      "edge_vs_ask": 0.0016346153846153837,
+      "difference": 0.006634615384615385
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-B78.5",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be 78-79\u00b0 on Dec 28, 2026?",
+      "subtitle": "78\u00b0 to 79\u00b0",
+      "strike_type": "between",
+      "floor_strike": 78.0,
+      "cap_strike": 79.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-T79",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be >79\u00b0 on Dec 28, 2026?",
+      "subtitle": "80\u00b0 or above",
+      "strike_type": "greater",
+      "floor_strike": 79.0,
+      "cap_strike": null,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-26DEC28-T72",
+      "event_ticker": "KXHIGHTPHX-26DEC28",
+      "title": "Will the maximum temperature be <72\u00b0 on Dec 28, 2026?",
+      "subtitle": "71\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 72.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.01,
+      "market_mid": 0.005,
+      "close_time": "2026-12-29T06:59:00Z",
+      "occurrence_datetime": "2026-12-29T15:00:00Z",
+      "updated_time": "2026-12-27T15:00:00.959533Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
+    }
+  ],
+  "model_method": "nws_anchored",
+  "model_bundle": "h15.joblib",
+  "observed_floor_f": 73.04,
+  "model_predicted_high_f": 73.04,
+  "model_correction_f": 0.04000000000000625,
+  "likely_low_f": 73,
+  "likely_high_f": 74,
+  "confidence": "MEDIUM",
+  "model_mae_f": 0.711088213527789,
+  "distribution": {
+    "73": 0.5344551282051282,
+    "74": 0.390224358974359,
+    "75": 0.05368589743589743,
+    "76": 0.021634615384615384
+  },
+  "bucket_probability_total": 1.0,
+  "largest_model_ask_gap": {
+    "ticker": "KXHIGHTPHX-26DEC28-B72.5",
+    "event_ticker": "KXHIGHTPHX-26DEC28",
+    "title": "Will the maximum temperature be 72-73\u00b0 on Dec 28, 2026?",
+    "subtitle": "72\u00b0 to 73\u00b0",
+    "strike_type": "between",
+    "floor_strike": 72.0,
+    "cap_strike": 73.0,
+    "yes_bid": 0.25,
+    "yes_ask": 0.32,
+    "last_price": 0.25,
+    "market_mid": 0.28500000000000003,
+    "close_time": "2026-12-29T06:59:00Z",
+    "occurrence_datetime": "2026-12-29T15:00:00Z",
+    "updated_time": "2026-12-27T15:00:00.959533Z",
+    "model_probability": 0.5344551282051282,
+    "edge_vs_ask": 0.2144551282051282,
+    "difference": 0.24945512820512816
+  },
+  "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
     "available": true,
-    "risk": "LOW",
-    "summary": "Observed KPHX sky cover suggests limited cloud shading",
-    "latest_cloud_fraction": 0.0,
-    "mean_cloud_fraction_2h": 0.0,
+    "risk": "HIGH",
+    "summary": "Heavy observed cloud cover may be suppressing solar heating at KPHX",
+    "latest_cloud_fraction": 0.875,
+    "mean_cloud_fraction_2h": 0.875,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263621040_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2026-12-28T10:40:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263621040_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2026-12-28T10:40:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20263622150_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2026-12-28T21:50:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20263622140_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2026-12-28T21:40:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2026-12-28T04:09:30.013016-07:00",
+    "collected_at_local": "2026-12-28T15:17:32.583001-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -346,7 +366,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 50.0
+    "observed_floor_f": 73.04
   },
   "wethr_observed_high": {
     "available": false,
@@ -354,11 +374,17 @@
     "omo_informed": false,
     "error": "401 Client Error: Unauthorized for url: https://wethr.net/api/v2/observations.php?station_code=KPHX&mode=wethr_high&logic=nws"
   },
-  "research_status": "WAITING FOR 8:00 AM MODEL",
   "historical_analogs": {
-    "available": false
+    "available": true,
+    "count": 1,
+    "checkpoint_hour": 15,
+    "current_temp_f": 72.0,
+    "median_final_high_f": 89.0,
+    "range_80_low_f": 89.0,
+    "range_80_high_f": 89.0,
+    "median_heating_remaining_f": 18.0
   },
-  "next_update_local": "2026-12-28T05:05:00-07:00",
+  "next_update_local": "2026-12-28T15:20:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -513,19 +539,19 @@
   "progression": [
     {
       "checkpoint_hour": null,
-      "latest_precise_temp_f": 46.04,
-      "latest_temp_f": 46.0,
+      "latest_precise_temp_f": 46.94,
+      "latest_temp_f": 47.0,
       "six_hour_max_f": null,
       "model_predicted_high_f": null,
       "nws_am_forecast_high_f": 73.0,
       "weather_risk": "MEDIUM"
     },
     {
-      "checkpoint_hour": null,
-      "latest_precise_temp_f": 46.94,
-      "latest_temp_f": 47.0,
-      "six_hour_max_f": null,
-      "model_predicted_high_f": null,
+      "checkpoint_hour": 15.0,
+      "latest_precise_temp_f": 71.96,
+      "latest_temp_f": 72.0,
+      "six_hour_max_f": 63.0,
+      "model_predicted_high_f": 73.04,
       "nws_am_forecast_high_f": 73.0,
       "weather_risk": "MEDIUM"
     }
