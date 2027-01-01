@@ -1,17 +1,17 @@
 {
   "date": "2027-01-01",
-  "updated_at_local": "2027-01-01T11:48:46.052945-07:00",
-  "latest_metar_time": "2027-01-01T10:51:00-07:00",
-  "latest_temp_f": 63.0,
-  "latest_precise_temp_f": 62.959999999999994,
-  "latest_dewpoint_f": 38.0,
-  "raw_metar_peak_f": 63.0,
-  "precise_metar_peak_f": 62.959999999999994,
+  "updated_at_local": "2027-01-01T14:35:01.486036-07:00",
+  "latest_metar_time": "2027-01-01T13:51:00-07:00",
+  "latest_temp_f": 75.0,
+  "latest_precise_temp_f": 75.02,
+  "latest_dewpoint_f": 33.0,
+  "raw_metar_peak_f": 75.0,
+  "precise_metar_peak_f": 75.02,
   "six_hour_max_f": 64,
   "six_hour_max_report_time": "2027-01-01T10:51:00-07:00",
   "nws_am_forecast_high_f": 76.0,
   "nws_am_issued_at": "2027-01-01T04:01:00-07:00",
-  "checkpoint_hour": 11,
+  "checkpoint_hour": 14,
   "weather_risk": "MEDIUM",
   "weather_reasons": [
     "Phoenix NWS discussion contains a convective/monsoon signal"
@@ -25,30 +25,6 @@
   "nws_live_forecast": {
     "available": true,
     "hours": [
-      {
-        "time": "2027-01-01T11:00:00-07:00",
-        "temp_f": 64.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "ESE"
-      },
-      {
-        "time": "2027-01-01T12:00:00-07:00",
-        "temp_f": 68.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "ESE"
-      },
-      {
-        "time": "2027-01-01T13:00:00-07:00",
-        "temp_f": 73.0,
-        "pop_pct": 0.0,
-        "short_forecast": "Sunny",
-        "wind_speed": "10 mph",
-        "wind_direction": "SE"
-      },
       {
         "time": "2027-01-01T14:00:00-07:00",
         "temp_f": 74.0,
@@ -76,81 +52,69 @@
       {
         "time": "2027-01-01T17:00:00-07:00",
         "temp_f": 74.0,
-        "pop_pct": 6.0,
+        "pop_pct": 3.0,
         "short_forecast": "Sunny",
         "wind_speed": "15 mph",
         "wind_direction": "S"
       },
       {
         "time": "2027-01-01T18:00:00-07:00",
-        "temp_f": 71.0,
-        "pop_pct": 6.0,
-        "short_forecast": "Mostly Clear",
-        "wind_speed": "15 mph",
-        "wind_direction": "S"
-      },
-      {
-        "time": "2027-01-01T19:00:00-07:00",
-        "temp_f": 69.0,
-        "pop_pct": 6.0,
+        "temp_f": 70.0,
+        "pop_pct": 3.0,
         "short_forecast": "Clear",
         "wind_speed": "15 mph",
         "wind_direction": "S"
       },
       {
+        "time": "2027-01-01T19:00:00-07:00",
+        "temp_f": 68.0,
+        "pop_pct": 3.0,
+        "short_forecast": "Mostly Clear",
+        "wind_speed": "15 mph",
+        "wind_direction": "S"
+      },
+      {
         "time": "2027-01-01T20:00:00-07:00",
-        "temp_f": 66.0,
-        "pop_pct": 14.0,
+        "temp_f": 65.0,
+        "pop_pct": 6.0,
         "short_forecast": "Mostly Clear",
         "wind_speed": "15 mph",
         "wind_direction": "SSE"
       }
     ],
-    "max_pop_pct": 14.0,
+    "max_pop_pct": 6.0,
     "thunder_possible": false,
     "rain_possible": false,
     "summary": "No meaningful rain/thunder signal in the remaining NWS hourly forecast",
-    "max_sky_cover_pct": 22.0,
+    "max_sky_cover_pct": 9.0,
     "sky_hours": [
       {
-        "time": "2027-01-01T11:00:00-07:00",
-        "sky_cover_pct": 4.0
-      },
-      {
-        "time": "2027-01-01T12:00:00-07:00",
-        "sky_cover_pct": 3.0
-      },
-      {
-        "time": "2027-01-01T13:00:00-07:00",
-        "sky_cover_pct": 3.0
-      },
-      {
         "time": "2027-01-01T14:00:00-07:00",
-        "sky_cover_pct": 7.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2027-01-01T15:00:00-07:00",
-        "sky_cover_pct": 5.0
+        "sky_cover_pct": 2.0
       },
       {
         "time": "2027-01-01T16:00:00-07:00",
-        "sky_cover_pct": 11.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2027-01-01T17:00:00-07:00",
-        "sky_cover_pct": 9.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2027-01-01T18:00:00-07:00",
-        "sky_cover_pct": 9.0
+        "sky_cover_pct": 3.0
       },
       {
         "time": "2027-01-01T19:00:00-07:00",
-        "sky_cover_pct": 4.0
+        "sky_cover_pct": 6.0
       },
       {
         "time": "2027-01-01T20:00:00-07:00",
-        "sky_cover_pct": 22.0
+        "sky_cover_pct": 9.0
       }
     ],
     "office": "PSR",
@@ -160,41 +124,34 @@
   },
   "afd": {
     "available": true,
-    "issued_at": "2027-01-01T11:25:00+00:00",
-    "product_id": "fff0eea4-9eb7-4671-a9a4-fcd49e3a3f1b",
-    "text": "\n000\nFXUS65 KPSR 011125\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n425 AM MST Fri Jan 1 2027\n\n.UPDATE...Updated 12Z Aviation Discussion.\n\n&&\n \n.KEY MESSAGES...\n\n- A potent Pacific storm system will impact the region later today\n  and Saturday resulting in strong gusty winds and widespread\n  moderate to locally heavy rainfall from this evening through \n  early Saturday.\n\n- Wind gusts in excess of 50 mph will be possible across southwest\n  Arizona and southeast California late this afternoon and evening\n  and in excess of 45 mph across south-central Arizona late this\n  evening into the early overnight hours.\n\n- Additional showers and isolated thunderstorms will be likely,\n  particularly across portions of south-central Arizona, during\n  the day Saturday.\n \n- Much quieter weather is expected beginning Sunday.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SATURDAY/... \nAn impressive Pacific weather system is not too far away as\ncurrent water vapor imagery shows clear signs of deepening just\noff the coast of southern California. There are several forecast \nconcerns for later today into early tonight, but likely most\nimportantly are the strong southerly winds developing by this \nevening as well as a line of thunderstorms potentially bringing \nlocalized severe wind gusts. \n\nModel guidance remains right on track with the upper level trough\ndeepening and becoming slightly negatively tilted as it moves \ninto our region later today. The strength of this weather system \nis rather impressive as H5 heights will stay at or near \nclimatological record lows for this time of year as it moves \nonshore into southern California tonight. The wind impacts from \nthe depth of this system will also be exacerbated by a rather \nstrong upper level ridge which stretches across the center part of\nthe CONUS. A very strong pressure gradient will develop later \ntoday across our region prompting windy conditions to develop \nacross the western deserts this afternoon. The low level pressure\ngradient will tighten even more going into this evening as the \ncold front moves into southeast California.\n\nForecast soundings show winds of 45-60 kts as low as 1000 feet \noff the ground out ahead the cold front. Guidance has been mixed \non how much of these strong winds will mix down to the surface, \nbut based on similar weather systems it would not be surprising to\nrealize 80% of those winds for several hours as the front \napproaches. High Wind Warnings and Windy Advisories have been \nissued across the area for late this afternoon through early \ntonight with the strongest gradient wind gusts in excess of 50 \nmph affecting the Lower CO River Valley and southwest Arizona.\n\nThe cold front will also help to drive a solid band of moderate\nrain moving from west to east later today and tonight with some\nembedded thunderstorms and/or a QLCS. Any squall line that may\nmove through is likely to briefly mix down even stronger winds,\nwith localized severe winds of 60-70 mph possible, particularly\nacross eastern portions of Riverside and Imperial Counties and\nthrough southwest Arizona. There is also the possibility of a \nbrief weak tornado or two as several of the necessary atmospheric\nparameters will be met for a quick spin-up along or just ahead of\nthe advancing squall line. Localized heavy rainfall will also \naccompany the front with rainfall rates likely briefly reaching \n1-2\" per hour. Expected rainfall amounts are still holding \nbetween 0.5-1.0\" across most of the lower deserts to 1.0-1.5\" \nover more favored upslope areas in or near higher terrain \nlocations. Flood Watches cover all of southeast California this \nafternoon/early evening and then for the foothills and higher \nterrain areas across central Arizona this evening and tonight. \n\nHi-res CAMs are in better agreement with the timing of the\nrainfall and the frontal passage, likely moving across the CO\nRiver early this evening and then through the Phoenix area around\nor just after midnight tonight. Most locations should only\nexpect 2-3 hrs of steady rainfall with maybe an hour or so of \nmoderate to heavy rainfall. The rainfall duration will be longer \nacross the Arizona high terrain, but less intense as the rain band\nis expected to become less defined after midnight. Additional \npost frontal shower activity is likely to affect at least the \nfoothills areas north of Phoenix through the eastern Arizona high \nterrain well into Saturday. CAMs also indicate the potential for \nisolated to scattered showers and maybe a few small hail producing\nthunderstorms across the Phoenix area (mostly northern and \neastern portions) Saturday afternoon.\n\nSnow levels will obviously be dropping behind the cold front\nSaturday morning, but the NBM continues to only show levels down\nto around 6000 feet. Elevations above 6000 feet will definitely\nhave potential of receiving accumulating snowfall of a few inches,\nbut we also can't rule out having snow down to 5500 feet or so \nwithin any more convective showers Saturday morning/afternoon. The\nair will feel quite chilly on Saturday with lower desert daytime \nhighs only reaching into the low to mid 60s while breezy \nconditions continue to prevail. \n\nMuch of the system energy will move east of the region by \nSaturday evening with any lingering showers coming to an end while\ndrier air in the mid levels quickly moves into the region from \nthe west. Skies are likely to clear out from west to east later on\nSaturday with virtually all of the lower deserts under clear \nskies by midnight. Winds will also gradually drop off Saturday\nevening into the overnight hours, but the latest guidance is\nholding onto at least some wind into Sunday morning. The residual\nsurface moisture from the rainfall and humidities likely reaching\nnear 100% should allow for some patchy fog to develop, but it may\nbe limited to more sheltered valley areas where the winds may be \nable to fully decouple. Have kept mention of fog in the forecast \nSunday morning, but it is still of somewhat low confidence. \n\n&&\n\n.LONG TERM /SUNDAY THROUGH THURSDAY/... \nThe Pacific weather system will fully eject east of the region \nearly on Sunday with weak upper level ridging building into the \nregion. This ridging or zonal flow will persist through at least \nthe first half of next week allowing temperatures to slowly climb\nback into the normal range by Monday or Tuesday followed by \nslightly above normal readings during the latter half of next \nweek. Ensembles do show a progressive and mostly dry weather\nsystem moving through or just brushing past our area to the north\nlate next week, but at this point its doubtful it will provide \nmuch of a chance of precipitation.\n\n&&\n\n.AVIATION...Updated at 1125Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nFU and HZ remains over the Phoenix Metro from last night's\nfireworks. The HZ and FU should start to clear out, with improving\nVIS around 15-16Z. Winds through the day will likely hold onto a\nSE component up until a line of showers and a cold front move\nthrough Friday night. Periods of cross-runway winds may impact \noperations at KPHX during the afternoon. Wind speeds will also \nincrease up to 7-12 kts with gusts up to 15-20 kts in the \nafternoon.\n\nWinds will increase through Friday evening ahead of a line of \nshowers and a cold front which are forecast to move through \nPhoenix terminals around to just after midnight local. Winds will\nbe capable of gusting up to 30-40 kts, especially with any \nintense lines of showers. A few embedded thunderstorms will be \npossible as well, but probability is too low to include in the TAF\nat this time (less than 20%). MVFR CIGs and VIS are expected with\nthis line and may temporarily fall below MVFR.\n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nSome fog has developed at KIPL with CIGs around 600 feet. The fog\ncould become thicker lowering CIGs even more and dropping VIS to\naround 2SM at times. The fog should lift by 15-16Z. Current N/NE\nwinds at KBLH will go S/SE by mid morning. Then the S/SE winds\nwill increase at both terminals through the afternoon ahead of an\narea or band of showers and isolated TS and a cold front, which\nwill move through this evening. Winds will be strongest at KBLH,\nwith S'rly gusts up to 35-45 kts and 30-35 kts at KIPL, peaking\naround sunset. Brief stronger gusts up to 45-50 kts will be\npossible with any intense shower or storm. BLDU and reduced VIS \nwill be possible with the strong winds; mainly at KBLH prior to \nthe arrival of SHRA. VFR CIGs will prevail through most of the TAF\nperiod and then may fall to IFR-MVFR in SHRA/TS.\n\n&&\n\n.FIRE WEATHER... \nA strong storm system will affect the region through Saturday \nbringing a period of moderate to heavy rainfall with isolated \nthunderstorms this evening into early tonight. Expect southerly \nwind gusts reaching 40-50 mph at times (locally higher) as early \nas late afternoon for the western districts and then later in the\nevening and early overnight for the eastern districts. Humidities\nwill remain quite elevated through the weekend with MinRHs mostly\nabove 50%. Lingering showers are expected for Saturday with below\nnormal temperatures and diminishing winds into Sunday. Weak high\npressure will move into the region going into early next week\nallowing temperatures to slowly climb while precipitation chances\nwill be near zero through at least the middle of next week.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...High Wind Warning from 2 PM this afternoon to 11 PM MST this \n     evening for AZZ530>533-535-536.\n\n     Flood Watch from this evening through Saturday morning for \n     AZZ530-533-534-537-542.\n\n     Flood Watch from late tonight through Saturday afternoon for \n     AZZ541-545-547-556>558-560>563.\n\n     Wind Advisory from 4 PM this afternoon to midnight MST tonight \n     for AZZ534-538-539-559.\n\n     Wind Advisory from 9 PM this evening to 2 AM MST Saturday for \n     AZZ537-540>544-546-548-550-551-553-554.\n\n     Wind Advisory from 11 PM this evening to 4 AM MST Saturday for \n     AZZ545-547-549-552-555>558-560>563.\n\nCA...High Wind Warning from 1 PM this afternoon to 10 PM PST this \n     evening for CAZ569-570.\n\n     Wind Advisory from 7 AM this morning to 4 PM PST this afternoon \n     for CAZ560-561-568.\n\n     Flood Watch from 11 AM PST this morning through late tonight for \n     CAZ560>570.\n\n     Wind Advisory from 1 PM this afternoon to 10 PM PST this evening \n     for CAZ564-565.\n\n     Wind Advisory from 4 PM this afternoon to 2 AM PST Sunday for \n     CAZ562.\n\n&&\n\n$$\n\nSHORT TERM...Kuhlman\nLONG TERM...Kuhlman\nAVIATION...Berislavich/Benedict\nFIRE WEATHER...Kuhlman\n",
+    "issued_at": "2027-01-01T19:56:00+00:00",
+    "product_id": "00c516d9-1589-4f66-ae0e-9be7c9a4c566",
+    "text": "\n000\nFXUS65 KPSR 011956\nAFDPSR\n\nArea Forecast Discussion\nNational Weather Service Phoenix AZ\n1256 PM MST Fri Jan 1 2027\n\n.KEY MESSAGES...\n\n- A potent Pacific storm system will impact the region later today\n  through Saturday resulting in strong gusty winds and widespread\n  moderate to locally heavy rainfall from this evening through \n  early Saturday. \n\n- Wind gusts in excess of 50 mph will be possible across \n  southwest Arizona and southeast California late this afternoon \n  and evening and in excess of 45 mph across south-central Arizona\n  late this evening through the early overnight hours. \n\n- Additional showers and isolated thunderstorms will be likely,\n  particularly across portions of south-central Arizona, during \n  the day Saturday.\n\n- Much quieter weather is expected beginning Sunday.\n\n&&\n\n.SHORT TERM /TODAY THROUGH SATURDAY/... \nLatest water vapor satellite imagery shows a very powerful upper-\nlevel low pressure system just off the central/southern CA coast \nwith an impressive, steady plume of deep moisture being directed \nonshore. This is resulting in bands of moderate to heavy rainfall \nacross much of the southern CA coast. Meanwhile, across our \nregion, conditions remain rather quiet for now with mostly clear \nskies being observed. The combination of abundant sunshine and \nsoutherly flow out ahead of the low pressure system will cause \ntemperatures this afternoon to spike several degrees above normal,  \nwith readings topping out in the mid 70s across much of the lower \ndesert communities.\n\nAs the upper trough and associated cold front continue to gradually \nmarch their way eastward later today, conditions will deteriorate\nfrom west to east. The impacts from this system will begin later \nthis afternoon across the western deserts before spreading \neastward into south-central AZ later this evening through the \novernight period. With 850-950 mb layer winds expected to reach \n50-60 kts, strong surface winds with peak gusts in excess of \n40-50 mph will likely develop. The strongest winds are expected \nacross much of southwest AZ through the Lower Colorado River \nValley area where High Wind Warnings are in effect. Wind \nadvisories are in effect elsewhere. With these very strong winds, \nareas of blowing dust will likely materialize causing significant \nreductions in visibilities and making travel hazardous. \n\nStrong frontogenetical forcing along the cold front will drive a \nsolid band of moderate to locally heavy rainfall from west to east \nlater this afternoon and tonight with embedded thunderstorms that \nwill likely develop into linear line segments. Activity will \nspread first across southeast CA during the late afternoon hours \nbefore shifting into southwest AZ during the early evening hours \nand south-central AZ during the late evening through the overnight\nhours. Any linear line segments will be capable of producing \nlocalized damaging wind gusts in excess of 60 mph. There is a \nvery low probability (<5% chance) given the favorable low-level \nshear profiles that a brief tornado or two could develop along the\nlinear line segment, with the Lower Colorado River Valley area \nhaving the best chance given the more favorable low-level \nmoisture and instability profiles. Rainfall amounts are expected \nto range between 0.5-1\" across the lower deserts, 1-1.5\" across \nthe favored upslope areas in Riverside, La Paz, and Maricopa \nCounties and upwards of 2\" across the higher terrain north and \neast of Phoenix. Even though the steady, widespread rainfall will\nbe associated with the passage of cold front-with the activity \nexpected to last 2-3 hours in any given location-locally heavier \nrainfall rates that could exceed 1\" per hour could result in some \nflooding issues. As a result, Flood Watches remain in effect \nacross all of southeast California this afternoon and evening and \nthen for the foothills and higher terrain areas across central \nArizona this evening into Saturday. \n\nEven though the steady, most widespread rainfall activity should be \ninto far eastern AZ by early Saturday morning, additional showers \nassociated with the upper-level low and cold core should redevelop \nacross portions of south-central AZ during the morning and afternoon \nhours. Activity will be more scattered in nature. With the cold \ncore moving overhead, mid-level lapse rates will steepen allowing \nfor an increase in instability with the latest GFS BUFR sounding \nfor Phoenix showing upwards of 200-400 J/KG of MUCAPE. Therefore, \nany showers that develop will likely be convective in nature \nresulting in lightning and small hail as well as brief heavy \ndownpours. With colder air moving in behind cold front, snow \nlevels are expected to drop as low as 5500-6000 feet and \npotentially lower even more briefly from any heavier precipitation\nbands as a result of dynamical cooling. Nevertheless, much of the\nsignificant snowfall accumulations should remain above 6000 feet \nwith areas between 5500-6000 feet potentially seeing a couple of \ninches. With the cool air advection, afternoon high temperatures \non Saturday will be noticeably cooler with readings topping out in\nthe low to mid 60s. \n\nAs the energy associated with the upper low moves east of the region \nand drier air in the mid-levels begins to filter in from the west,\nany lingering showers should come to an end by Saturday evening. \nThis will be followed by clearing skies and light winds. The \nresidual low-level moisture and surface humidities reaching near \n100% will likely allow for some patchy fog to develop by early \nSunday morning. \n\n&&\n\n.LONG TERM /SUNDAY THROUGH THURSDAY/... \nThe Pacific weather system will fully eject east of the region \nearly on Sunday with weak upper level ridging building into the \nregion. This ridging or zonal flow will persist through at least \nthe first half of next week allowing temperatures to slowly climb\nback into the normal range by Monday or Tuesday followed by \nslightly above normal readings during the latter half of next \nweek. Ensembles do show a progressive and mostly dry weather\nsystem moving through or just brushing past our area to the north\nlate next week, but at this point its doubtful it will provide \nmuch of a chance of precipitation.\n\n&&\n\n.AVIATION...Updated at 1845Z.\n\nSouth Central Arizona including KPHX, KIWA, KSDL, and KDVT:\nThe main aviation concerns during the TAF period will be gusty\nwinds, low CIGs, and reduced VIS due to SHRA and iso TSRA activity\nlate this evening into tonight. Until then, conditions during the\nafternoon should be fairly tame, with only occasionally breezy \nSE/SSE winds to account for. After a brief lull in gusts after \nsunset, they will quickly reemerge and become stronger than \nbefore, with readings between 25-30 kt being common. Much of the \nrainfall should remain off to the west through about 06-08Z, but \nVCSH popping up as early as 03Z would not be surprising.\n\nThe bulk of greatest impacts will be focused between 08-12Z, with\nheavy rain reducing surface VIS, gusts potentially reaching \nupwards of 40 kt, and CIGs falling as low as 2-3 kft. These low\nbases should also result in mountain obscuration. The heaviest\nrain should push to the east after 10-11Z, but SHRA/VCSH may\nlinger as late as 14-15Z. CIGs do not appear likely to rapidly\nimprove in the wake of the heaviest rain band, and it is not out\nof the question that several hours of of MVFR conditions are\nobserved through the end of the current TAF forecast. Winds should\ngradually relax through Saturday morning, but are expected to\nremain marginally breezy. \n\nSoutheast California/Southwest Arizona including KIPL and KBLH:\nThe main aviation concerns will be strong winds, along with SHRA\nand iso TSRA activity this evening. Gusts 25-30 kt will be common\nthis afternoon at KIPL, with even stronger gusts upwards of 40 kt\nexpected at KBLH. Winds of this magnitude will be capable of \ngenerating areas of BLDU/BLSA, which could result in reduced \nsurface VIS at times.\n\nThe bulk of anticipated rainfall should occur within a window of \n23-02Z at KIPL, and 02-04Z at KBLH, though some VCSH a few hours \nbefore cannot be ruled out. Surface VIS reductions will once again\nbe an operational concern, along with continued gusty winds. \nConfidence regarding sub-VFR CIGs is low at this time, and \ntherefore have been omitted from the TAF for now, but it would not\nbe surprising to see a few observations dip into MVFR territory,\nespecially at KBLH. Lingering SHRA/VCSH may be seen around the \nregion into mid Saturday morning, but conditions should gradually \nimprove after the may band of rain pushes east after 04Z. \n\n&&\n\n.FIRE WEATHER... \nA strong storm system will affect the region through Saturday \nbringing a period of moderate to heavy rainfall with isolated \nthunderstorms this evening into early tonight. Expect southerly \nwind gusts reaching 40-50 mph at times (locally higher) as early \nas late afternoon for the western districts and then later in the\nevening and early overnight for the eastern districts. Humidities\nwill remain quite elevated through the weekend with MinRHs mostly\nabove 50%. Lingering showers are expected for Saturday with below\nnormal temperatures and diminishing winds into Sunday. Weak high\npressure will move into the region going into early next week\nallowing temperatures to slowly climb while precipitation chances\nwill be near zero through at least the middle of next week.\n\n&&\n\n.PSR WATCHES/WARNINGS/ADVISORIES...\nAZ...High Wind Warning until 11 PM MST this evening for AZZ530>533-\n     535-536.\n\n     Flood Watch from 7 PM MST this evening through Saturday morning \n     for AZZ530-533-534-537-542.\n\n     Flood Watch from midnight MST tonight through Saturday afternoon \n     for AZZ541-545-547-556>558-560>563.\n\n     Wind Advisory from 4 PM this afternoon to midnight MST tonight \n     for AZZ534-538-539-559.\n\n     Wind Advisory from 9 PM this evening to 2 AM MST Saturday for \n     AZZ537-540>544-546-548-550-551-553-554.\n\n     Wind Advisory from 11 PM this evening to 4 AM MST Saturday for \n     AZZ545-547-549-552-555>558-560>563.\n\nCA...High Wind Warning until 10 PM PST this evening for CAZ569-570.\n\n     Wind Advisory until 4 PM PST this afternoon for CAZ560-561-568.\n\n     Flood Watch through late tonight for CAZ560>570.\n\n     Wind Advisory until 10 PM PST this evening for CAZ564-565.\n\n     Wind Advisory from 4 PM this afternoon to 2 AM PST Sunday for \n     CAZ562.\n\n&&\n\n$$\n\nSHORT TERM...Lojero\nLONG TERM...Kuhlman \nAVIATION...RW \nFIRE WEATHER...Kuhlman\n",
     "risk": "HIGH",
-    "high_terms": [],
+    "high_terms": [
+      "damaging wind"
+    ],
     "convective_terms": [
       "thunderstorm",
       "convective",
+      "lightning",
       "showers",
       "shower"
     ],
     "negative_signals": 0,
-    "snippet": "- Additional showers and isolated thunderstorms will be likely, particularly across portions of south-central Arizona, during the day Saturday. There are several forecast concerns for later today into early tonight, but likely most importantly are the strong southerly winds developing by this evening as well as a line of thunderstorms potentially bringing localized severe wind gusts.",
+    "snippet": "- Additional showers and isolated thunderstorms will be likely, particularly across portions of south-central Arizona, during the day Saturday. Strong frontogenetical forcing along the cold front will drive a solid band of moderate to locally heavy rainfall from west to east later this afternoon and tonight with embedded thunderstorms that will likely develop into linear line segments.",
     "source": "NWS Phoenix Area Forecast Discussion"
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2027-01-01T18:34:57+00:00",
-    "prior_time_utc": "2027-01-01T18:04:57+00:00",
+    "latest_time_utc": "2026-12-28T23:54:07+00:00",
+    "prior_time_utc": "2026-12-28T23:24:07+00:00",
     "current": {
-      "echo_fraction_by_radius": {
-        "0": 0.0,
-        "10": 0.0,
-        "25": 0.0,
-        "50": 0.0
-      },
+      "echo_fraction_by_radius": {},
       "nearest_echo_miles": null
     },
     "prior": {
-      "echo_fraction_by_radius": {
-        "0": 0.0,
-        "10": 0.0,
-        "25": 0.0,
-        "50": 0.0
-      },
+      "echo_fraction_by_radius": {},
       "nearest_echo_miles": null
     },
     "risk": "LOW",
@@ -213,35 +170,16 @@
       "strike_type": "between",
       "floor_strike": 74.0,
       "cap_strike": 75.0,
-      "yes_bid": 0.25,
-      "yes_ask": 0.28,
-      "last_price": 0.25,
-      "market_mid": 0.265,
-      "close_time": "2027-01-02T06:59:00Z",
-      "occurrence_datetime": "2027-01-02T15:00:00Z",
-      "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.5677811550151975,
-      "edge_vs_ask": 0.2877811550151975,
-      "difference": 0.30278115501519753
-    },
-    {
-      "ticker": "KXHIGHTPHX-27JAN01-T74",
-      "event_ticker": "KXHIGHTPHX-27JAN01",
-      "title": "Will the maximum temperature be <74\u00b0 on Jan 1, 2027?",
-      "subtitle": "73\u00b0 or below",
-      "strike_type": "less",
-      "floor_strike": null,
-      "cap_strike": 74.0,
       "yes_bid": 0.0,
       "yes_ask": 0.01,
-      "last_price": 0.04,
+      "last_price": 0.01,
       "market_mid": 0.005,
       "close_time": "2027-01-02T06:59:00Z",
       "occurrence_datetime": "2027-01-02T15:00:00Z",
       "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.2857142857142857,
-      "edge_vs_ask": 0.2757142857142857,
-      "difference": 0.2807142857142857
+      "model_probability": 0.5252293577981652,
+      "edge_vs_ask": 0.5152293577981651,
+      "difference": 0.5202293577981651
     },
     {
       "ticker": "KXHIGHTPHX-27JAN01-B76.5",
@@ -251,16 +189,16 @@
       "strike_type": "between",
       "floor_strike": 76.0,
       "cap_strike": 77.0,
-      "yes_bid": 0.66,
-      "yes_ask": 0.7,
-      "last_price": 0.7,
-      "market_mid": 0.6799999999999999,
+      "yes_bid": 0.69,
+      "yes_ask": 0.79,
+      "last_price": 0.76,
+      "market_mid": 0.74,
       "close_time": "2027-01-02T06:59:00Z",
       "occurrence_datetime": "2027-01-02T15:00:00Z",
       "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.13009118541033435,
-      "edge_vs_ask": -0.5699088145896656,
-      "difference": -0.5499088145896656
+      "model_probability": 0.4388379204892966,
+      "edge_vs_ask": -0.35116207951070344,
+      "difference": -0.3011620795107034
     },
     {
       "ticker": "KXHIGHTPHX-27JAN01-B78.5",
@@ -270,16 +208,16 @@
       "strike_type": "between",
       "floor_strike": 78.0,
       "cap_strike": 79.0,
-      "yes_bid": 0.07,
-      "yes_ask": 0.09,
-      "last_price": 0.1,
-      "market_mid": 0.08,
+      "yes_bid": 0.22,
+      "yes_ask": 0.32,
+      "last_price": 0.27,
+      "market_mid": 0.27,
       "close_time": "2027-01-02T06:59:00Z",
       "occurrence_datetime": "2027-01-02T15:00:00Z",
       "updated_time": "2026-12-31T15:00:00.947389Z",
-      "model_probability": 0.01641337386018237,
-      "edge_vs_ask": -0.07358662613981762,
-      "difference": -0.06358662613981764
+      "model_probability": 0.035932721712538224,
+      "edge_vs_ask": -0.2840672782874618,
+      "difference": -0.2340672782874618
     },
     {
       "ticker": "KXHIGHTPHX-27JAN01-B80.5",
@@ -318,33 +256,41 @@
       "model_probability": 0,
       "edge_vs_ask": -0.01,
       "difference": -0.005
+    },
+    {
+      "ticker": "KXHIGHTPHX-27JAN01-T74",
+      "event_ticker": "KXHIGHTPHX-27JAN01",
+      "title": "Will the maximum temperature be <74\u00b0 on Jan 1, 2027?",
+      "subtitle": "73\u00b0 or below",
+      "strike_type": "less",
+      "floor_strike": null,
+      "cap_strike": 74.0,
+      "yes_bid": 0.0,
+      "yes_ask": 0.01,
+      "last_price": 0.04,
+      "market_mid": 0.005,
+      "close_time": "2027-01-02T06:59:00Z",
+      "occurrence_datetime": "2027-01-02T15:00:00Z",
+      "updated_time": "2026-12-31T15:00:00.947389Z",
+      "model_probability": 0,
+      "edge_vs_ask": -0.01,
+      "difference": -0.005
     }
   ],
   "model_method": "nws_anchored",
-  "model_bundle": "h11.joblib",
-  "observed_floor_f": 64.0,
-  "model_predicted_high_f": 74.34091976861615,
-  "model_correction_f": -1.6590802313838537,
-  "likely_low_f": 73,
-  "likely_high_f": 76,
+  "model_bundle": "h14.joblib",
+  "observed_floor_f": 75.02,
+  "model_predicted_high_f": 75.48523747461499,
+  "model_correction_f": -0.5147625253850094,
+  "likely_low_f": 75,
+  "likely_high_f": 77,
   "confidence": "MEDIUM",
-  "model_mae_f": 0.9472882473127653,
+  "model_mae_f": 0.8255376300395664,
   "distribution": {
-    "64": 0.00425531914893617,
-    "65": 0.00425531914893617,
-    "66": 0.00425531914893617,
-    "67": 0.00425531914893617,
-    "68": 0.00425531914893617,
-    "69": 0.01641337386018237,
-    "70": 0.01641337386018237,
-    "71": 0.00425531914893617,
-    "72": 0.028571428571428574,
-    "73": 0.19878419452887539,
-    "74": 0.356838905775076,
-    "75": 0.2109422492401216,
-    "76": 0.11367781155015197,
-    "77": 0.01641337386018237,
-    "78": 0.01641337386018237
+    "75": 0.5252293577981652,
+    "76": 0.25,
+    "77": 0.18883792048929662,
+    "78": 0.035932721712538224
   },
   "bucket_probability_total": 1.0,
   "largest_model_ask_gap": {
@@ -355,16 +301,16 @@
     "strike_type": "between",
     "floor_strike": 74.0,
     "cap_strike": 75.0,
-    "yes_bid": 0.25,
-    "yes_ask": 0.28,
-    "last_price": 0.25,
-    "market_mid": 0.265,
+    "yes_bid": 0.0,
+    "yes_ask": 0.01,
+    "last_price": 0.01,
+    "market_mid": 0.005,
     "close_time": "2027-01-02T06:59:00Z",
     "occurrence_datetime": "2027-01-02T15:00:00Z",
     "updated_time": "2026-12-31T15:00:00.947389Z",
-    "model_probability": 0.5677811550151975,
-    "edge_vs_ask": 0.2877811550151975,
-    "difference": 0.30278115501519753
+    "model_probability": 0.5252293577981652,
+    "edge_vs_ask": 0.5152293577981651,
+    "difference": 0.5202293577981651
   },
   "research_status": "EDGE WATCH \u2014 WEATHER RISK MEDIUM",
   "satellite": {
@@ -374,18 +320,18 @@
     "latest_cloud_fraction": 0.25,
     "mean_cloud_fraction_2h": 0.25,
     "cloud_fraction_trend_2h": 0.0,
-    "latest_cloud_fraction_below_20000": 0.0,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20270011820_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2027-01-01T18:20:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270011820_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2027-01-01T18:20:00+00:00",
+    "latest_cloud_fraction_below_20000": 0.25,
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20270012110_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2027-01-01T21:10:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270012110_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2027-01-01T21:10:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2027-01-01T11:48:09.385163-07:00",
+    "collected_at_local": "2027-01-01T14:34:18.308196-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -425,7 +371,7 @@
     },
     "source": "Wethr.net Forecasts API v2",
     "research_only": true,
-    "observed_floor_f": 64.0
+    "observed_floor_f": 75.02
   },
   "wethr_observed_high": {
     "available": false,
@@ -436,7 +382,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2027-01-01T11:50:00-07:00",
+  "next_update_local": "2027-01-01T14:35:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
@@ -604,6 +550,15 @@
       "latest_temp_f": 63.0,
       "six_hour_max_f": 64.0,
       "model_predicted_high_f": 74.34091976861615,
+      "nws_am_forecast_high_f": 76.0,
+      "weather_risk": "MEDIUM"
+    },
+    {
+      "checkpoint_hour": 14.0,
+      "latest_precise_temp_f": 75.02,
+      "latest_temp_f": 75.0,
+      "six_hour_max_f": 64.0,
+      "model_predicted_high_f": 75.48523747461499,
       "nws_am_forecast_high_f": 76.0,
       "weather_risk": "MEDIUM"
     }
