@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at_local": "2027-01-01T02:17:05.308490-07:00",
+  "updated_at_local": "2027-01-01T02:40:55.358105-07:00",
   "latest_metar_time": "2027-01-01T01:51:00-07:00",
   "latest_temp_f": 53.0,
   "latest_precise_temp_f": 53.06,
@@ -288,14 +288,24 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-28T23:54:07+00:00",
-    "prior_time_utc": "2026-12-28T23:24:07+00:00",
+    "latest_time_utc": "2027-01-01T09:12:55+00:00",
+    "prior_time_utc": "2027-01-01T08:42:55+00:00",
     "current": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "prior": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "risk": "LOW",
@@ -314,17 +324,17 @@
     "mean_cloud_fraction_2h": 0.5,
     "cloud_fraction_trend_2h": 0.0,
     "latest_cloud_fraction_below_20000": 0.5,
-    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20270010900_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
-    "geocolor_time_utc": "2027-01-01T09:00:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270010840_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2027-01-01T08:40:00+00:00",
+    "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20270010920_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
+    "geocolor_time_utc": "2027-01-01T09:20:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270010920_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2027-01-01T09:20:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2027-01-01T02:16:58.602919-07:00",
+    "collected_at_local": "2027-01-01T02:40:23.867630-07:00",
     "models": {
       "HRRR": {
         "available": false,
