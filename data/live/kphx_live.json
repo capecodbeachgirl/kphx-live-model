@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at_local": "2027-01-01T14:35:01.486036-07:00",
+  "updated_at_local": "2027-01-01T14:41:06.309034-07:00",
   "latest_metar_time": "2027-01-01T13:51:00-07:00",
   "latest_temp_f": 75.0,
   "latest_precise_temp_f": 75.02,
@@ -144,14 +144,24 @@
   },
   "radar": {
     "available": true,
-    "latest_time_utc": "2026-12-28T23:54:07+00:00",
-    "prior_time_utc": "2026-12-28T23:24:07+00:00",
+    "latest_time_utc": "2027-01-01T21:22:58+00:00",
+    "prior_time_utc": "2027-01-01T20:52:58+00:00",
     "current": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "prior": {
-      "echo_fraction_by_radius": {},
+      "echo_fraction_by_radius": {
+        "0": 0.0,
+        "10": 0.0,
+        "25": 0.0,
+        "50": 0.0
+      },
       "nearest_echo_miles": null
     },
     "risk": "LOW",
@@ -189,16 +199,16 @@
       "strike_type": "between",
       "floor_strike": 76.0,
       "cap_strike": 77.0,
-      "yes_bid": 0.69,
+      "yes_bid": 0.72,
       "yes_ask": 0.79,
       "last_price": 0.76,
-      "market_mid": 0.74,
+      "market_mid": 0.755,
       "close_time": "2027-01-02T06:59:00Z",
       "occurrence_datetime": "2027-01-02T15:00:00Z",
       "updated_time": "2026-12-31T15:00:00.947389Z",
       "model_probability": 0.4388379204892966,
       "edge_vs_ask": -0.35116207951070344,
-      "difference": -0.3011620795107034
+      "difference": -0.3161620795107034
     },
     {
       "ticker": "KXHIGHTPHX-27JAN01-B78.5",
@@ -209,15 +219,15 @@
       "floor_strike": 78.0,
       "cap_strike": 79.0,
       "yes_bid": 0.22,
-      "yes_ask": 0.32,
+      "yes_ask": 0.27,
       "last_price": 0.27,
-      "market_mid": 0.27,
+      "market_mid": 0.245,
       "close_time": "2027-01-02T06:59:00Z",
       "occurrence_datetime": "2027-01-02T15:00:00Z",
       "updated_time": "2026-12-31T15:00:00.947389Z",
       "model_probability": 0.035932721712538224,
-      "edge_vs_ask": -0.2840672782874618,
-      "difference": -0.2340672782874618
+      "edge_vs_ask": -0.2340672782874618,
+      "difference": -0.20906727828746177
     },
     {
       "ticker": "KXHIGHTPHX-27JAN01-B80.5",
@@ -323,15 +333,15 @@
     "latest_cloud_fraction_below_20000": 0.25,
     "geocolor_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/GEOCOLOR/20270012110_GOES18-ABI-psr-GEOCOLOR-600x600.jpg",
     "geocolor_time_utc": "2027-01-01T21:10:00+00:00",
-    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270012110_GOES18-ABI-psr-13-600x600.jpg",
-    "infrared_time_utc": "2027-01-01T21:10:00+00:00",
+    "infrared_image_url": "https://cdn.star.nesdis.noaa.gov/WFO/psr/13/20270012120_GOES18-ABI-psr-13-600x600.jpg",
+    "infrared_time_utc": "2027-01-01T21:20:00+00:00",
     "errors": [],
     "image_note": "GOES images are a visual cross-check in this version. The shading label uses KPHX-observed sky cover and does not alter the validated temperature prediction.",
     "source": "NOAA/NESDIS/STAR GOES imagery + KPHX METAR sky cover"
   },
   "wethr": {
     "available": false,
-    "collected_at_local": "2027-01-01T14:34:18.308196-07:00",
+    "collected_at_local": "2027-01-01T14:40:35.195817-07:00",
     "models": {
       "HRRR": {
         "available": false,
@@ -382,7 +392,7 @@
   "historical_analogs": {
     "available": false
   },
-  "next_update_local": "2027-01-01T14:35:00-07:00",
+  "next_update_local": "2027-01-01T14:50:00-07:00",
   "model_accuracy": {
     "7_day": [
       {
